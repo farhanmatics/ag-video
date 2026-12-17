@@ -1,0 +1,161 @@
+/* ==========================================================================
+   6 TYPES OF RAG — INSTAGRAM 4:5 (1080x1350) WITH 1:1 CENTER SAFE ZONE
+   All HUD, diagrams, captions, and handle sit inside y: 155..1195
+   so neither 1:1 crop nor 4:5 crop cuts anything off!
+   ========================================================================== */
+
+html,
+body,
+#root {
+  width: 1080px;
+  height: 1350px;
+}
+
+.hf-top-progress {
+  top: 135px;
+}
+
+.hf-hud {
+  top: 155px;
+  left: 56px;
+  right: 56px;
+}
+
+.stage {
+  top: 205px;
+  left: 56px;
+  right: 56px;
+  bottom: 325px;
+}
+
+.scene {
+  gap: 10px;
+}
+
+.scene-head {
+  gap: 10px;
+}
+
+.hf-step-tag__pill {
+  font-size: 22px;
+  padding: 6px 18px;
+}
+
+.hf-step-tag__label {
+  font-size: 22px;
+}
+
+.scene-title {
+  font-size: 54px;
+}
+
+.scene-title--hook {
+  font-size: 68px;
+}
+
+.scene-kicker {
+  font-size: 26px;
+  padding: 6px 18px;
+}
+
+.rag-grid {
+  gap: 12px;
+}
+
+.rag-tile {
+  padding: 14px 18px;
+}
+
+.rag-tile__num {
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+}
+
+.rag-tile__label {
+  font-size: 28px;
+}
+
+.pipe {
+  gap: 8px;
+}
+
+.pipe-node {
+  padding: 14px 20px;
+}
+
+.pipe-node__title {
+  font-size: 30px;
+}
+
+.pipe-node__meta {
+  font-size: 24px;
+}
+
+.pipe-arrow {
+  height: 20px;
+}
+
+.doc-row {
+  gap: 10px;
+}
+
+.doc-card {
+  padding: 12px 18px;
+  font-size: 26px;
+}
+
+.lane-card {
+  padding: 16px 18px;
+  gap: 10px;
+}
+
+.graph-box {
+  padding: 14px;
+}
+
+.graph-box svg {
+  height: 140px;
+}
+
+.cluster-card {
+  padding: 14px 10px;
+  font-size: 24px;
+}
+
+.token-grid {
+  gap: 12px;
+}
+
+.token-badge {
+  padding: 16px 16px;
+  font-size: 24px;
+}
+
+.tool-box {
+  padding: 14px 10px;
+  font-size: 24px;
+}
+
+.cta-box {
+  padding: 18px 24px;
+  font-size: 34px;
+}
+
+.hf-caption-wrap {
+  bottom: 215px;
+  left: 56px;
+  right: 56px;
+}
+
+.hf-caption-pill {
+  font-size: 44px;
+  padding: 12px 26px;
+}
+
+.hf-handle {
+  bottom: 162px;
+  left: 56px;
+  right: 56px;
+  font-size: 24px;
+}

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Tourista — Dark Isometric Tech</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/components.css" />
+    <link rel="stylesheet" href="./tourista-dark.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      class="dt-canvas"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="33.87"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- Audio Tracks -->
+      <audio
+        id="voiceover"
+        src="./assets/audio/tourista-voiceover-female.mp3"
+        data-start="0"
+        data-duration="31.87"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="bgm"
+        src="./assets/audio/lofi-music-background-hits-352712.mp3"
+        data-start="0"
+        data-duration="33.87"
+        data-volume="0.14"
+      ></audio>
+
+      <!-- Top Segmented Stepper HUD -->
+      <div class="dt-stepper" data-layout-allow-safe-zone>
+        <div id="dt-step-label" class="dt-stepper__label">এক সফরে<br />দুই স্বর্গ</div>
+        <div class="dt-stepper__tracks">
+          <div class="dt-step is-active">
+            <div class="dt-step__bar"><div class="dt-step__fill"></div></div>
+            <div class="dt-step__name">স্বর্গ</div>
+          </div>
+          <div class="dt-step">
+            <div class="dt-step__bar"><div class="dt-step__fill"></div></div>
+            <div class="dt-step__name">মালদ্বীপ</div>
+          </div>
+          <div class="dt-step">
+            <div class="dt-step__bar"><div class="dt-step__fill"></div></div>
+            <div class="dt-step__name">শ্রীলঙ্কা</div>
+          </div>
+          <div class="dt-step">
+            <div class="dt-step__bar"><div class="dt-step__fill"></div></div>
+            <div class="dt-step__name">বুকিং</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tourista Watermark (Scenes 1-5) -->
+      <div id="dt-watermark" class="dt-watermark" data-layout-allow-safe-zone>
+        <img src="./assets/tourista-logo/tourista-logo-white.png" alt="Tourista" />
+      </div>
+
+      <!-- Main Safe-Zone Stage -->
+      <main class="stage">
+        <!-- SCENE 1: HOOK -->
+        <section id="scene-1" class="scene">
+          <div class="scene-head">
+            <div class="dt-kicker">6 NIGHTS · 7 DAYS PACKAGE</div>
+            <h1 id="s1-title" class="dt-title">
+              এক সফরে <span id="s1-marker" class="dt-marker">দুই স্বর্গ</span> 🇲🇻🇱🇰
+            </h1>
+          </div>
+
+          <div class="dt-split">
+            <div id="s1-maldives" class="dt-split-card dt-split-card--cyan">
+              <div>
+                <div style="font-size: 40px; font-weight: 800; color: #38bdf8;">🌊 মালদ্বীপ</div>
+                <div style="font-family: var(--hf-font-mono); font-size: 24px; color: var(--hf-ink-muted); margin-top: 6px;">LAGOONS &amp; ISLANDS</div>
+              </div>
+              <span class="dt-chip" style="border-color: #38bdf8; color: #38bdf8;">01</span>
+            </div>
+            <div id="s1-srilanka" class="dt-split-card dt-split-card--lime">
+              <div>
+                <div style="font-size: 40px; font-weight: 800; color: #a3e635;">🍃 শ্রীলঙ্কা</div>
+                <div style="font-family: var(--hf-font-mono); font-size: 24px; color: var(--hf-ink-muted); margin-top: 6px;">HILLS · SIGIRIYA · TRAIN</div>
+              </div>
+              <span class="dt-chip" style="border-color: #a3e635; color: #a3e635;">02</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 2: MALDIVES -->
+        <section id="scene-2" class="scene">
+          <div class="scene-head">
+            <div class="dt-kicker">DESTINATION 01</div>
+            <h2 class="dt-title">🌊 <span id="s2-marker" class="dt-marker">মালদ্বীপ</span></h2>
+          </div>
+
+          <svg viewBox="0 0 760 64" width="100%" height="56">
+            <path id="s2-wave" d="M 10 32 Q 110 4, 210 32 T 410 32 T 610 32 T 750 32" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" />
+          </svg>
+
+          <div class="dt-stack">
+            <div id="s2-f1" class="dt-feature">
+              <span class="dt-feature__title">নীল সমুদ্র</span>
+              <span class="dt-chip" style="border-color: #38bdf8;">LAGOON</span>
+            </div>
+            <div id="s2-f2" class="dt-feature">
+              <span class="dt-feature__title">সাদা বালুর সৈকত</span>
+              <span class="dt-chip" style="border-color: #fbbf24;">BEACH</span>
+            </div>
+            <div id="s2-f3" class="dt-feature">
+              <span class="dt-feature__title">মনোমুগ্ধকর দ্বীপ</span>
+              <span class="dt-chip" style="border-color: #a3e635;">ISLANDS</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 3: SRI LANKA -->
+        <section id="scene-3" class="scene">
+          <div class="scene-head">
+            <div class="dt-kicker">DESTINATION 02</div>
+            <h2 class="dt-title">🍃 <span id="s3-marker" class="dt-marker">শ্রীলঙ্কা</span></h2>
+          </div>
+
+          <svg viewBox="0 0 760 72" width="100%" height="64">
+            <path id="s3-route" d="M 20 56 L 220 20 L 420 50 L 620 14 L 740 36" fill="none" stroke="#A3E635" stroke-width="5" stroke-linecap="round" />
+          </svg>
+
+          <div class="dt-stack">
+            <div id="s3-f1" class="dt-feature">
+              <span class="dt-feature__title">সবুজ পাহাড় ও চা-বাগান</span>
+              <span class="dt-chip">TEA HILLS</span>
+            </div>
+            <div id="s3-f2" class="dt-feature">
+              <span class="dt-feature__title">বিখ্যাত সিগিরিয়া</span>
+              <span class="dt-chip" style="border-color: #fbbf24; color: #fbbf24;">Sigiriya</span>
+            </div>
+            <div id="s3-f3" class="dt-feature">
+              <span class="dt-feature__title">স্বপ্নের মতো ট্রেন যাত্রা</span>
+              <span class="dt-chip" style="border-color: #38bdf8; color: #38bdf8;">Scenic Train</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 4: WHAT'S INCLUDED -->
+        <section id="scene-4" class="scene">
+          <div class="scene-head">
+            <div class="dt-kicker">ALL-IN-ONE PACKAGE</div>
+            <h2 class="dt-title"><span id="s4-marker" class="dt-marker">সব প্যাকেজেই!</span></h2>
+          </div>
+
+          <div class="dt-checklist" style="width: 100%;">
+            <div id="s4-c1" class="dt-check-row"><span class="dt-check-dot">✓</span><span>রিটার্ন এয়ার টিকিট</span></div>
+            <div id="s4-c2" class="dt-check-row"><span class="dt-check-dot">✓</span><span>হোটেল + দৈনিক ব্রেকফাস্ট</span></div>
+            <div id="s4-c3" class="dt-check-row"><span class="dt-check-dot">✓</span><span>এয়ারপোর্ট পিকআপ ও ড্রপ</span></div>
+            <div id="s4-c4" class="dt-check-row"><span class="dt-check-dot">✓</span><span>দর্শনীয় স্থান ভ্রমণ ও পরিবহন</span></div>
+            <div id="s4-c5" class="dt-check-row"><span class="dt-check-dot">✓</span><span>ট্যুর প্ল্যানিং ও সহায়তা</span></div>
+          </div>
+        </section>
+
+        <!-- SCENE 5: PRICE -->
+        <section id="scene-5" class="scene">
+          <div id="s5-card" class="dt-price-card">
+            <span id="s5-marker" class="dt-marker" style="font-size: 32px;">৬ রাত | ৭ দিন</span>
+            <div style="display: flex; align-items: center; gap: 14px; margin-top: 8px;">
+              <img src="./assets/tourista-logo/tourista-icon-white.png" alt="Tourista" style="width: 64px; height: 64px; object-fit: contain;" />
+              <span style="font-size: 34px; font-weight: 800; color: var(--hf-ink);">জনপ্রতি মাত্র</span>
+            </div>
+            <div class="dt-price-amount">৳৯৪,৫০০</div>
+            <div class="dt-chip" style="border-color: rgba(163, 230, 53, 0.5);">মালদ্বীপ + শ্রীলঙ্কা</div>
+          </div>
+        </section>
+
+        <!-- SCENE 6: CALL TO ACTION -->
+        <section id="scene-6" class="scene">
+          <div id="s6-card" class="dt-endcard">
+            <span id="s6-marker" class="dt-marker" style="font-size: 30px;">📌 সিট সীমিত — বুকিং চলছে!</span>
+            <img src="./assets/tourista-logo/tourista-logo-white.png" alt="Tourista" style="width: 440px; max-width: 85%;" />
+            <div style="font-size: 30px; font-weight: 700; color: #e2e8f0;">আজই কল করুন টুরিস্টায়</div>
+            <div style="width: 100%; display: flex; flex-direction: column; gap: 14px;">
+              <div id="s6-p1" class="dt-phone-pill">📞 +8801711-111222</div>
+              <div id="s6-p2" class="dt-phone-pill">📞 +8801711-665778</div>
+            </div>
+            <div style="font-family: var(--hf-font-mono); font-size: 22px; color: var(--hf-ink-muted);">Your Journey, Our Responsibility.</div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Bare Floating Captions -->
+      <div class="dt-caption-wrap">
+        <div id="dt-caption" class="dt-caption"></div>
+      </div>
+
+      <!-- Bottom Brand Pill -->
+      <div class="dt-brand-pill" data-layout-allow-safe-zone>Tourista</div>
+    </div>
+
+    <script type="module" src="./tourista-dark.js"></script>
+  </body>
+</html>

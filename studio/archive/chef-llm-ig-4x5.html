@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <title>Chef LLM — Explainer Reel</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/components.css" />
+    <link rel="stylesheet" href="./chef-llm.css" />
+    <link rel="stylesheet" href="./chef-llm-ig-4x5.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      class="dt-canvas"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="91.19"
+      data-width="1080"
+      data-height="1350"
+      data-fps="30"
+    >
+      <audio id="voiceover" src="./assets/audio/chef-voiceover.mp3" data-start="0" data-duration="89.69" data-volume="1"></audio>
+      <audio id="bgm" src="./assets/audio/lofi-music-background-hits-352712.mp3" data-start="0" data-duration="91.19" data-volume="0.09"></audio>
+
+      <!-- Top 4-Chapter Stepper HUD -->
+      <div class="dt-stepper" data-layout-allow-safe-zone>
+        <div id="dt-step-label" class="dt-stepper__label">CH 0<br />HOOK</div>
+        <div class="dt-stepper__tracks">
+          <div class="dt-step is-active"><div class="dt-step__bar"><div class="dt-step__fill"></div></div><div class="dt-step__name">Tokens</div></div>
+          <div class="dt-step"><div class="dt-step__bar"><div class="dt-step__fill"></div></div><div class="dt-step__name">GPU</div></div>
+          <div class="dt-step"><div class="dt-step__bar"><div class="dt-step__fill"></div></div><div class="dt-step__name">KV Cache</div></div>
+          <div class="dt-step"><div class="dt-step__bar"><div class="dt-step__fill"></div></div><div class="dt-step__name">Paged</div></div>
+        </div>
+      </div>
+
+      <main class="stage">
+        <!-- SCENE 1: HOOK -->
+        <section id="scene-1" class="scene">
+          <div id="s1-magic" class="ch-title">✨ AI = Magic? ✨</div>
+          <div id="s1-kitchen" class="ch-title">AI = <span id="s1-marker" class="dt-marker">Kitchen</span></div>
+          <div id="s1-chef"></div>
+        </section>
+
+        <!-- SCENE 2: ORDER / PROMPT -->
+        <section id="scene-2" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">ORDER = YOUR PROMPT</div>
+            <h2 class="ch-title">One Word at a Time</h2>
+          </div>
+          <div id="s2-ticket" class="token-chip" style="font-size: 32px;">"What's the capital of France?"</div>
+          <div id="s2-chef"></div>
+        </section>
+
+        <!-- SCENE 3: TOKENS -->
+        <section id="scene-3" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">CHAPTER 01</div>
+            <h2 class="ch-title"><span id="s3-marker" class="dt-marker">Tokens</span></h2>
+          </div>
+          <div id="s3-word" class="token-chip">"capital"</div>
+          <div id="s3-chips" class="token-row">
+            <span class="token-chip token-chip--lime">capit</span>
+            <span class="token-chip token-chip--lime">al</span>
+          </div>
+          <div id="s3-nums" class="token-row">
+            <span class="token-chip token-chip--cyan">8421</span>
+            <span class="token-chip token-chip--cyan">290</span>
+          </div>
+        </section>
+
+        <!-- SCENE 4: MATHS & PROBABILITIES -->
+        <section id="scene-4" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">MOST LIKELY NEXT WORD</div>
+            <div id="s4-chef"></div>
+          </div>
+          <div class="plate-row">
+            <div id="s4-p1" class="plate-card plate-card--win"><span>🍽️ Paris</span><span class="dt-marker">92%</span></div>
+            <div id="s4-p2" class="plate-card"><span>🍽️ Lyon</span><span class="ch-sub">5%</span></div>
+            <div id="s4-p3" class="plate-card"><span>🍽️ cheese</span><span class="ch-sub">1%</span></div>
+          </div>
+        </section>
+
+        <!-- SCENE 5: NEXT WORD LOOP -->
+        <section id="scene-5" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">ONE TOKEN AT A TIME</div>
+            <h2 class="ch-title">Serve &rarr; Repeat</h2>
+          </div>
+          <div class="token-row">
+            <span id="s5-w1" class="token-chip">The</span>
+            <span id="s5-w2" class="token-chip">capital</span>
+            <span id="s5-w3" class="token-chip">is</span>
+            <span id="s5-w4" class="token-chip token-chip--lime">Paris</span>
+          </div>
+        </section>
+
+        <!-- SCENE 6: CPU -->
+        <section id="scene-6" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">CHAPTER 02</div>
+            <h2 class="ch-title"><span id="s6-marker" class="dt-marker">CPU</span>: Lone Cook</h2>
+          </div>
+          <div id="s6-chef"></div>
+          <div id="s6-timer" class="dt-chip" style="border-color: var(--hf-coral); color: var(--hf-coral); font-size: 32px;">⏱️ SLOW · SEQUENTIAL</div>
+        </section>
+
+        <!-- SCENE 7: GPU (300 MINI COOKS) -->
+        <section id="scene-7" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">CHAPTER 02</div>
+            <h2 class="ch-title"><span id="s7-marker" class="dt-marker">GPU</span>: 1000s in Parallel</h2>
+          </div>
+          <div id="s7-grid" class="gpu-grid"></div>
+        </section>
+
+        <!-- SCENE 8: RE-CHOPPING PROBLEM -->
+        <section id="scene-8" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">THE PROBLEM</div>
+            <h2 class="ch-title">Re-doing Old Work 😤</h2>
+          </div>
+          <div id="s8-chef"></div>
+          <div id="s8-count" class="dt-chip" style="border-color: var(--hf-coral); font-size: 34px;">🧅 Chopped 47 times!</div>
+        </section>
+
+        <!-- SCENE 9: KV CACHE -->
+        <section id="scene-9" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">CHAPTER 03</div>
+            <h2 class="ch-title"><span id="s9-marker" class="dt-marker">KV Cache</span></h2>
+          </div>
+          <div id="s9-chef"></div>
+          <div id="s9-prep" class="token-row">
+            <span class="token-chip token-chip--lime">The</span>
+            <span class="token-chip token-chip--lime">capital</span>
+            <span class="token-chip token-chip--lime">is</span>
+          </div>
+        </section>
+
+        <!-- SCENE 10: RESERVED != USED -->
+        <section id="scene-10" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">RESERVED ≠ USED</div>
+            <h2 class="ch-title">Giant Empty Shelves</h2>
+          </div>
+          <div id="s10-shelves" class="shelf-stack">
+            <div class="shelf-row"><div class="shelf-tiny-box">ORD 1</div></div>
+            <div class="shelf-row"><div class="shelf-tiny-box">ORD 2</div></div>
+            <div class="shelf-row"><div class="shelf-tiny-box">ORD 3</div></div>
+          </div>
+          <div id="s10-fridge"></div>
+        </section>
+
+        <!-- SCENE 11: PAGEDATTENTION -->
+        <section id="scene-11" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">CHAPTER 04</div>
+            <h2 class="ch-title"><span id="s11-marker" class="dt-marker">PagedAttention</span></h2>
+          </div>
+          <div id="s11-boxes" class="paged-grid">
+            <div class="paged-box" style="background: #F2B544;">7</div>
+            <div class="paged-box" style="background: #5DAA68;">3</div>
+            <div class="paged-box" style="background: #F2B544;">7</div>
+            <div class="paged-box" style="background: #38BDF8;">1</div>
+            <div class="paged-box" style="background: #5DAA68;">3</div>
+            <div class="paged-box" style="background: #F2B544;">7</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 20px; width: 100%; justify-content: center;">
+            <div id="s11-chef"></div>
+            <div id="s11-clip" class="dt-card" style="font-family: var(--hf-font-mono); font-size: 28px;">
+              📋 Order 7 &rarr; 1, 3, 6
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 12: 2-4x THROUGHPUT -->
+        <section id="scene-12" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">SAME GPU · MORE CUSTOMERS</div>
+            <h2 class="ch-title">Less Waste!</h2>
+          </div>
+          <div id="s12-chef"></div>
+          <div id="s12-stamp" class="stamp-red">2–4× THROUGHPUT</div>
+          <div class="ch-kicker">vLLM paper, 2023</div>
+        </section>
+
+        <!-- SCENE 13: RECAP -->
+        <section id="scene-13" class="scene">
+          <div class="scene-head">
+            <div class="ch-kicker">FOLLOW FOR PART 2</div>
+            <h2 class="ch-title">Kitchen Happy 🤌</h2>
+          </div>
+          <div class="dt-checklist" style="width: 100%;">
+            <div id="s13-c1" class="dt-check-row"><span class="dt-check-dot">✓</span><span>🔪 Tokens &amp; Next Word</span></div>
+            <div id="s13-c2" class="dt-check-row"><span class="dt-check-dot">✓</span><span>⚡ GPU Parallel Cooks</span></div>
+            <div id="s13-c3" class="dt-check-row"><span class="dt-check-dot">✓</span><span>🥡 KV Cache Prep</span></div>
+            <div id="s13-c4" class="dt-check-row"><span class="dt-check-dot">✓</span><span>📋 PagedAttention</span></div>
+          </div>
+          <div id="s13-chef"></div>
+        </section>
+      </main>
+
+      <div class="dt-caption-wrap">
+        <div id="dt-caption" class="dt-caption"></div>
+      </div>
+
+      <div class="dt-brand-pill" data-layout-allow-safe-zone>@learn.with.han</div>
+    </div>
+
+    <script type="module" src="./chef-llm.js"></script>
+  </body>
+</html>

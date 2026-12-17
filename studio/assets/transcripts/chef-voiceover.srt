@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:05,800
+Everyone thinks AI is magic. It's not. It's a kitchen, a very stressed kitchen,
+
+2
+00:00:06,000 --> 00:00:10,700
+an order comes in your question. The chef cooks the answer one word at a time.
+
+3
+00:00:11,140 --> 00:00:16,680
+First, the words get chopped into small pieces called tokens, and every piece becomes a number.
+
+4
+00:00:17,160 --> 00:00:21,280
+And the chef does maths. Lots of maths. To pick the most likely next word,
+
+5
+00:00:21,800 --> 00:00:27,680
+serve one word. Look at the whole order again. Pick the next word over and over until the answer's
+
+6
+00:00:28,240 --> 00:00:33,660
+one chef doing all that maths. That's a CPU talented, but mostly working alone.
+
+7
+00:00:34,220 --> 00:00:39,320
+Slow. A GPU is a kitchen with thousands of cooks, all chopping at the same time.
+
+8
+00:00:39,840 --> 00:00:45,620
+Fust. But here's the problem. For every new word, the chef rechops everything from the start.
+
+9
+00:00:46,200 --> 00:00:51,380
+Wasteful. So, kitchens keep a prep station, the KV cache. Work that's already chopped,
+
+10
+00:00:51,380 --> 00:00:56,760
+gets saved and reused. Great. But more customers means more prep containers.
+
+11
+00:00:57,460 --> 00:01:03,640
+An old kitchens reserved a giant shelf for every order, just in case. Most of it stayed empty.
+
+12
+00:01:04,180 --> 00:01:09,560
+Inter-page detention. Store prep in small. Equal boxes. Anywhere there's space.
+
+13
+00:01:10,100 --> 00:01:15,580
+With a list of where each order's boxes are. Less waste. More customers. Same kitchen.
+
+14
+00:01:15,580 --> 00:01:19,940
+In the original research, that meant two to four times more work done.
+
+15
+00:01:20,420 --> 00:01:24,520
+So, tokens, maths, next word. GPU for speed.

@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:08,020
+Your AI is a yes man. In 2025, open AI even rolled back a ChatGPT update because it became too
+
+2
+00:00:08,020 --> 00:00:13,980
+flattering. Here are five prompts that turn it into your toughest critic. Save this one. One,
+
+3
+00:00:14,460 --> 00:00:21,240
+devil's advocate. It argues against your idea as hard as it can. Two, premortem. Imagine it to
+
+4
+00:00:21,240 --> 00:00:28,220
+year from now and your plan failed. Ask why. Three, red team. It attacks your plan like a competitor would.
+
+5
+00:00:28,860 --> 00:00:35,160
+Four, expose. If finds the assumptions you didn't notice you were making. Five, brutal honesty.
+
+6
+00:00:35,780 --> 00:00:42,920
+The big one. One warning. Harsh isn't the same as right. Always ask for reasons and how confident it is.
+
+7
+00:00:43,480 --> 00:00:48,460
+Pro tip. Put number five in your custom instructions and it applies to every chat.
+
+8
+00:00:49,060 --> 00:00:54,660
+Praise feels good. Criticism makes you better. Which one are you trying first? Follow learn with Han
+
+9
+00:00:54,660 --> 00:00:55,040
+for more.

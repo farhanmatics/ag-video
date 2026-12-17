@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.venv/
+studio/.hyperframes/
+*.log
+.env
+.env.local
+.env.*.local
+export/
+content/
+raw footage/
+style referene/
+.qodo/

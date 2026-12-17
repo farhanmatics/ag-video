@@ -1,0 +1,108 @@
+1
+00:00:00,050 --> 00:00:01,926
+Your AI is a yes-man.
+
+2
+00:00:01,926 --> 00:00:08,941
+In 2025, OpenAI even rolled back a ChatGPT update because it became too flattering.
+
+3
+00:00:08,941 --> 00:00:12,576
+Here are five prompts that turn it into your toughest critic.
+
+4
+00:00:12,576 --> 00:00:13,635
+Save this one.
+
+5
+00:00:13,635 --> 00:00:15,484
+One: Devil's Advocate.
+
+6
+00:00:15,484 --> 00:00:18,737
+It argues against your idea, as hard as it can.
+
+7
+00:00:18,737 --> 00:00:18,941
+...
+
+8
+00:00:18,941 --> 00:00:20,573
+Two: Pre-mortem.
+
+9
+00:00:20,573 --> 00:00:23,571
+Imagine it's a year from now and your plan failed.
+
+10
+00:00:23,571 --> 00:00:24,451
+Ask why.
+
+11
+00:00:24,451 --> 00:00:24,655
+...
+
+12
+00:00:24,655 --> 00:00:26,275
+Three: Red Team.
+
+13
+00:00:26,275 --> 00:00:28,571
+It attacks your plan like a competitor would.
+
+14
+00:00:28,571 --> 00:00:28,775
+...
+
+15
+00:00:28,775 --> 00:00:30,127
+Four: Expose.
+
+16
+00:00:30,127 --> 00:00:33,380
+It finds the assumptions you didn't notice you were making.
+
+17
+00:00:33,380 --> 00:00:33,584
+...
+
+18
+00:00:33,584 --> 00:00:35,612
+Five: Brutal Honesty.
+
+19
+00:00:35,612 --> 00:00:36,581
+The big one.
+
+20
+00:00:36,581 --> 00:00:36,785
+...
+
+21
+00:00:36,785 --> 00:00:39,923
+One warning: harsh isn't the same as right.
+
+22
+00:00:39,923 --> 00:00:43,239
+Always ask for reasons and how confident it is.
+
+23
+00:00:43,239 --> 00:00:48,864
+Pro tip: put number five in your custom instructions, and it applies to every chat.
+
+24
+00:00:48,864 --> 00:00:50,012
+Praise feels good.
+
+25
+00:00:50,012 --> 00:00:51,926
+Criticism makes you better.
+
+26
+00:00:51,926 --> 00:00:53,596
+Which one are you trying first?
+
+27
+00:00:53,596 --> 00:00:55,420
+Follow Learn with Han for more.
+

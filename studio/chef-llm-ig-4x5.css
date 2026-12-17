@@ -1,0 +1,90 @@
+/* ==========================================================================
+   CHEF LLM — INSTAGRAM 4:5 (1080x1350) WITH 1:1 CENTER SAFE ZONE (y: 145..1205)
+   ========================================================================== */
+
+html,
+body,
+#root {
+  width: 1080px;
+  height: 1350px;
+}
+
+.dt-stepper {
+  top: 150px;
+  left: 56px;
+  right: 56px;
+  padding: 12px 18px;
+}
+
+.stage {
+  top: 235px;
+  left: 56px;
+  right: 56px;
+  bottom: 325px;
+}
+
+.scene {
+  gap: 10px;
+}
+
+.ch-kicker {
+  font-size: 22px;
+}
+
+.ch-title {
+  font-size: 54px;
+}
+
+.token-chip {
+  font-size: 30px;
+  padding: 12px 20px;
+}
+
+.plate-card {
+  padding: 14px 20px;
+  font-size: 28px;
+}
+
+.gpu-grid {
+  gap: 3px;
+  padding: 10px;
+}
+
+.gpu-grid svg {
+  width: 28px;
+  height: 31px;
+}
+
+.shelf-row {
+  height: 54px;
+}
+
+.shelf-tiny-box {
+  height: 38px;
+  font-size: 18px;
+}
+
+.dt-check-row {
+  font-size: 24px;
+}
+
+.stamp-red {
+  font-size: 38px;
+  padding: 10px 22px;
+}
+
+.dt-caption-wrap {
+  bottom: 215px;
+  left: 56px;
+  right: 56px;
+}
+
+.dt-caption {
+  font-size: 44px;
+}
+
+.dt-brand-pill {
+  bottom: 162px;
+  font-size: 22px;
+  padding: 6px 20px;
+}

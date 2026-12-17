@@ -1,0 +1,167 @@
+/* ==========================================================================
+   5 AI JOBS FOR 2027 — INSTAGRAM 4:5 (1080x1350) WITH 1:1 CENTER SAFE ZONE
+   All HUD, visuals, captions, and handle sit inside y: 135..1215
+   ========================================================================== */
+
+html,
+body,
+#root {
+  width: 1080px;
+  height: 1350px;
+}
+
+.hf-top-progress {
+  top: 135px;
+}
+
+.hf-hud {
+  top: 154px;
+  left: 56px;
+  right: 56px;
+}
+
+.aj-stage {
+  top: 200px;
+  left: 56px;
+  right: 56px;
+  bottom: 325px;
+}
+
+.aj-scene {
+  gap: 12px;
+}
+
+.aj-title {
+  font-size: 50px;
+}
+
+.aj-kicker-text {
+  font-size: 28px;
+}
+
+.aj-pill {
+  font-size: 21px;
+  padding: 6px 15px;
+}
+
+.aj-role-name {
+  font-size: 42px;
+}
+
+.aj-strike-card {
+  padding: 12px 18px;
+  font-size: 24px;
+}
+
+.aj-slam-stat {
+  padding: 16px 24px;
+}
+
+.aj-slam-stat__num {
+  font-size: 68px;
+}
+
+.aj-slam-stat__sub {
+  font-size: 19px;
+}
+
+.aj-broll-frame {
+  max-width: 440px;
+  max-height: 220px;
+}
+
+.aj-card {
+  padding: 16px 20px;
+}
+
+.aj-phone {
+  padding: 14px 18px;
+  gap: 8px;
+}
+
+.aj-phone__top {
+  font-size: 19px;
+  padding-bottom: 6px;
+}
+
+.aj-chat-user,
+.aj-chat-ai {
+  padding: 8px 14px;
+  font-size: 20px;
+}
+
+.aj-chat-feed {
+  height: 126px;
+}
+
+.aj-chat-track {
+  gap: 8px;
+}
+
+.aj-chat-typing {
+  padding: 8px 12px;
+}
+
+.aj-chat-typing span {
+  width: 7px;
+  height: 7px;
+}
+
+.aj-chart-card {
+  padding: 14px 18px;
+  gap: 10px;
+}
+
+.aj-bar-label {
+  font-size: 20px;
+}
+
+.aj-bar-track {
+  height: 18px;
+}
+
+.aj-data-card__src {
+  font-size: 19px;
+}
+
+.aj-chip {
+  padding: 8px 16px;
+  font-size: 21px;
+}
+
+.aj-exam {
+  padding: 14px 18px;
+  gap: 8px;
+}
+
+.aj-exam-row {
+  padding: 9px 14px;
+  font-size: 21px;
+}
+
+.aj-vote-grid {
+  gap: 8px;
+}
+
+.aj-vote-row {
+  padding: 10px 18px;
+  font-size: 23px;
+}
+
+.hf-caption-wrap {
+  bottom: 210px;
+  left: 56px;
+  right: 56px;
+}
+
+.hf-caption-pill {
+  font-size: 36px;
+  padding: 10px 22px;
+}
+
+.aj-handle {
+  bottom: 160px;
+  left: 56px;
+  right: 56px;
+  font-size: 22px;
+}

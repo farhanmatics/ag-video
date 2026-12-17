@@ -1,0 +1,59 @@
+{
+  "name": "clean-system-design",
+  "description": "Audio & SFX mapping matched to studio/assets/sfx/earshot/ and vectordb_reel_sample_60s.mp4 pacing.",
+  "loudness": {
+    "targetLufs": -14,
+    "truePeakDb": -1.0,
+    "bgmVolume": 0.07,
+    "voiceoverDuckMusicDb": -16
+  },
+  "voiceover": {
+    "cadence": "Clear, steady technical explainer pacing (~140-155 wpm) with crisp 0.2-0.4s pauses at diagram transitions.",
+    "measuredSampleMeanDb": -19.0,
+    "measuredSampleMaxDb": -1.8
+  },
+  "sfxCues": {
+    "scene_transition": {
+      "trigger": "sceneTransition()",
+      "file": "./assets/sfx/earshot/whoosh.wav",
+      "durationSec": 0.30,
+      "volume": 0.45
+    },
+    "broll_cut": {
+      "trigger": "brollCut()",
+      "file": "./assets/sfx/earshot/low_bass_hit.wav",
+      "durationSec": 0.24,
+      "volume": 0.55
+    },
+    "card_pop": {
+      "trigger": "popIn() / staggerCards()",
+      "file": "./assets/sfx/earshot/card_click.wav",
+      "durationSec": 0.29,
+      "volume": 0.45
+    },
+    "node_activate": {
+      "trigger": "activateNode() / drawConnector()",
+      "file": "./assets/sfx/earshot/bubble_pop.wav",
+      "durationSec": 0.25,
+      "volume": 0.40
+    },
+    "problem_alert": {
+      "trigger": "THE PROBLEM / x WRONG / mismatch state",
+      "file": "./assets/sfx/earshot/warning_ping.wav",
+      "durationSec": 0.49,
+      "volume": 0.45
+    },
+    "code_query": {
+      "trigger": "WHERE ... / embedding array reveal",
+      "file": "./assets/sfx/earshot/typing.wav",
+      "durationSec": 0.60,
+      "volume": 0.25
+    },
+    "save_outro": {
+      "trigger": "Saved bookmark / poll outro",
+      "file": "./assets/sfx/earshot/save_click.wav",
+      "durationSec": 0.32,
+      "volume": 0.50
+    }
+  }
+}

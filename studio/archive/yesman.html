@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Stop Yes-Man AI — Reel</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/components.css" />
+    <link rel="stylesheet" href="./yesman-full.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      class="hf-paper-bg"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="72.82"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- Voiceover + Lo-fi Bed (6-8% volume) -->
+      <audio id="voiceover" src="./assets/audio/yesman-voiceover-human-paced.mp3" data-start="0" data-duration="71.32" data-volume="1"></audio>
+      <audio id="bgm" src="./assets/audio/lofi-music-background-hits-352712.mp3" data-start="0" data-duration="72.82" data-volume="0.07"></audio>
+
+      <!-- Earshot Transition SFX -->
+      <audio id="sfx-pop1" src="./assets/sfx/earshot/bubble_pop.wav" data-start="0.20" data-duration="0.32" data-volume="0.45"></audio>
+      <audio id="sfx-pop2" src="./assets/sfx/earshot/bubble_pop.wav" data-start="0.65" data-duration="0.32" data-volume="0.45"></audio>
+      <audio id="sfx-pop3" src="./assets/sfx/earshot/bubble_pop.wav" data-start="1.10" data-duration="0.32" data-volume="0.45"></audio>
+      <audio id="sfx-scratch" src="./assets/sfx/earshot/record_scratch.wav" data-start="2.52" data-duration="1.02" data-volume="0.50"></audio>
+      <audio id="sfx-whoosh" src="./assets/sfx/earshot/whoosh.wav" data-start="9.54" data-duration="0.30" data-volume="0.50"></audio>
+      <audio id="sfx-c1" src="./assets/sfx/earshot/card_click.wav" data-start="15.28" data-duration="0.29" data-volume="0.50"></audio>
+      <audio id="sfx-c2" src="./assets/sfx/earshot/card_click.wav" data-start="22.50" data-duration="0.29" data-volume="0.50"></audio>
+      <audio id="sfx-c3" src="./assets/sfx/earshot/card_click.wav" data-start="30.44" data-duration="0.29" data-volume="0.50"></audio>
+      <audio id="sfx-c4" src="./assets/sfx/earshot/card_click.wav" data-start="36.92" data-duration="0.29" data-volume="0.50"></audio>
+      <audio id="sfx-bass" src="./assets/sfx/earshot/low_bass_hit.wav" data-start="43.70" data-duration="0.24" data-volume="0.65"></audio>
+      <audio id="sfx-warn" src="./assets/sfx/earshot/warning_ping.wav" data-start="49.74" data-duration="0.49" data-volume="0.50"></audio>
+      <audio id="sfx-type" src="./assets/sfx/earshot/typing.wav" data-start="57.80" data-duration="2.65" data-volume="0.40"></audio>
+      <audio id="sfx-save" src="./assets/sfx/earshot/save_click.wav" data-start="59.80" data-duration="0.32" data-volume="0.55"></audio>
+
+      <div class="hf-top-progress"><div id="top-progress-fill" class="hf-top-progress__fill"></div></div>
+
+      <div class="hf-hud">
+        <div id="hud-breadcrumb" class="hf-hud__breadcrumb" data-layout-allow-safe-zone>// 01 · hook · yes-man ai</div>
+        <div class="hf-step-dots">
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+        </div>
+      </div>
+
+      <main class="ym-stage">
+        <!-- SCENE 1: HOOK -->
+        <section id="scene-1" class="ym-scene">
+          <h1 class="ym-title">Your AI is a <span class="hf-emphasis">Yes-Man</span></h1>
+          <div id="s1-bubbles" class="ym-bubble-grid">
+            <div class="ym-bubble-chip">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#DF2C1D"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+              Great idea!
+            </div>
+            <div class="ym-bubble-chip">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#16A34A"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+              Brilliant!
+            </div>
+            <div class="ym-bubble-chip">10/10 Plan!</div>
+          </div>
+          <div id="s1-news" class="ym-news">
+            <div class="ym-news__meta">TECH REPORT · APRIL 2025</div>
+            <div class="ym-news__title">OpenAI rolls back 'sycophantic' ChatGPT update</div>
+          </div>
+        </section>
+
+        <!-- SCENE 2: SETUP -->
+        <section id="scene-2" class="ym-scene">
+          <h2 class="ym-title">5 Prompts for <span class="hf-emphasis">Brutal</span> Feedback</h2>
+          <div id="s2-save" class="ym-pill" style="font-size: 38px; padding: 14px 36px;">SAVE THIS 📌</div>
+        </section>
+
+        <!-- SCENE 3: PROMPT 1 -->
+        <section id="scene-3" class="ym-scene">
+          <div id="s3-card" class="ym-card">
+            <div class="ym-card__top">
+              <span class="ym-pill">PROMPT 1</span>
+              <span class="ym-tech-name">Devil's Advocate</span>
+            </div>
+            <div class="ym-prompt-mono">"Argue against my idea as strongly as you can. Give the 3 best reasons it could be wrong."</div>
+          </div>
+        </section>
+
+        <!-- SCENE 4: PROMPT 2 -->
+        <section id="scene-4" class="ym-scene">
+          <div id="s4-card" class="ym-card">
+            <div class="ym-card__top">
+              <span class="ym-pill">PROMPT 2</span>
+              <span class="ym-tech-name">Pre-mortem</span>
+            </div>
+            <div class="ym-prompt-mono">"It's 12 months from now and this plan has failed. Write the most likely reasons why, ranked by likelihood."</div>
+          </div>
+        </section>
+
+        <!-- SCENE 5: PROMPT 3 -->
+        <section id="scene-5" class="ym-scene">
+          <div id="s5-card" class="ym-card">
+            <div class="ym-card__top">
+              <span class="ym-pill">PROMPT 3</span>
+              <span class="ym-tech-name">Red Team</span>
+            </div>
+            <div class="ym-prompt-mono">"Act as my toughest competitor. How would you beat this plan or exploit its weaknesses?"</div>
+          </div>
+        </section>
+
+        <!-- SCENE 6: PROMPT 4 -->
+        <section id="scene-6" class="ym-scene">
+          <div id="s6-card" class="ym-card">
+            <div class="ym-card__top">
+              <span class="ym-pill">PROMPT 4</span>
+              <span class="ym-tech-name">Expose</span>
+            </div>
+            <div class="ym-prompt-mono">"List every assumption my plan depends on. Mark which ones are unproven, and how I could test each one."</div>
+          </div>
+        </section>
+
+        <!-- SCENE 7: PROMPT 5 -->
+        <section id="scene-7" class="ym-scene">
+          <div id="s7-card" class="ym-card">
+            <div class="ym-card__top">
+              <span class="ym-pill">PROMPT 5</span>
+              <span class="ym-tech-name">Brutal Honesty</span>
+            </div>
+            <div class="ym-prompt-mono">"Don't praise me to please me. If I'm wrong, say so directly. If you don't know, say you don't know. If the plan should be scrapped, tell me."</div>
+          </div>
+        </section>
+
+        <!-- SCENE 8: WARNING -->
+        <section id="scene-8" class="ym-scene">
+          <h2 class="ym-title">One <span class="hf-emphasis">Warning</span></h2>
+          <div id="s8-card" class="ym-card ym-card--amber">
+            <div class="ym-card__top">
+              <span class="ym-pill ym-pill--amber">ADD-ON</span>
+              <span class="ym-tech-name" style="color: #b45309;">Ask for Reasons</span>
+            </div>
+            <div class="ym-prompt-mono">"For each criticism, give your reasoning and a confidence level (high / medium / low)."</div>
+          </div>
+        </section>
+
+        <!-- SCENE 9: PRO TIP (SETTINGS UI MOCKUP) -->
+        <section id="scene-9" class="ym-scene">
+          <h2 class="ym-title">Pro <span class="hf-emphasis">Tip</span></h2>
+          <div id="s9-win" class="ym-win">
+            <div class="ym-win__bar"><span>ChatGPT · Settings</span><span>@learn.with.han</span></div>
+            <div class="ym-win__body">
+              <div class="ym-win__nav"><span>&rarr; Personalization</span><span>CUSTOM INSTRUCTIONS</span></div>
+              <div id="s9-box" class="ym-win__box">"Don't praise me to please me. If I'm wrong, say so directly..."</div>
+              <div id="s9-save" class="ym-win__save">Save ✓</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 10: CLOSE -->
+        <section id="scene-10" class="ym-scene">
+          <h2 class="ym-title">Which one <span class="hf-emphasis">first?</span></h2>
+          <div id="s10-grid" class="ym-recap-grid">
+            <div class="ym-recap-row"><span>01 · Devil's Advocate</span><span class="ym-pill">SAVE</span></div>
+            <div class="ym-recap-row"><span>02 · Pre-mortem</span><span class="ym-pill">SAVE</span></div>
+            <div class="ym-recap-row"><span>03 · Red Team</span><span class="ym-pill">SAVE</span></div>
+            <div class="ym-recap-row"><span>04 · Expose</span><span class="ym-pill">SAVE</span></div>
+            <div class="ym-recap-row"><span>05 · Brutal Honesty</span><span class="ym-pill">SAVE</span></div>
+          </div>
+        </section>
+      </main>
+
+      <div class="hf-caption-wrap"><div id="caption-pill" class="hf-caption-pill"></div></div>
+      <div class="ym-handle" data-layout-allow-safe-zone>@learn.with.han</div>
+    </div>
+
+    <script type="module" src="./yesman-full.js"></script>
+  </body>
+</html>

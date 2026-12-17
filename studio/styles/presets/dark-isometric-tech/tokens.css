@@ -1,0 +1,59 @@
+/* ==========================================================================
+   DARK ISOMETRIC TECH — STYLE TOKENS
+   Derived from style referene/new-sample-2/dark.mp4 (9:16 Dark Tech Explainer)
+   Measured: luma 36.4, contrast 41.4, saturation 0.341, warmth -6.9
+   ========================================================================== */
+
+:root {
+  /* Canvas & Safe Zones (9:16 Vertical) */
+  --hf-width: 1080px;
+  --hf-height: 1920px;
+  --hf-safe-top: 72px;
+  --hf-safe-bottom: 240px;
+  --hf-safe-x: 64px;
+
+  /* Dark Obsidian & Glass Surfaces */
+  --hf-ground: #0a0d12;
+  --hf-ground-elevated: #11161f;
+  --hf-surface: rgba(20, 25, 35, 0.88);
+  --hf-surface-solid: #141923;
+  --hf-grid-line: rgba(255, 255, 255, 0.055);
+  --hf-border-hairline: 1.5px solid rgba(255, 255, 255, 0.14);
+
+  /* Ink & Text */
+  --hf-ink: #f8fafc;
+  --hf-ink-muted: #94a3b8;
+  --hf-ink-dim: rgba(248, 250, 252, 0.25);
+  --hf-ink-dark: #0a0d12;
+
+  /* Neon & Isometric Accents */
+  --hf-lime: #a3e635;          /* Signature marker highlight, active stepper, ticks */
+  --hf-lime-soft: rgba(163, 230, 53, 0.16);
+  --hf-cyan: #38bdf8;          /* Data routes, smart shortcuts, glowing blocks */
+  --hf-amber: #fbbf24;         /* Packages, warm highlights */
+  --hf-coral: #f43f5e;         /* Inefficient paths, warnings */
+
+  /* Radii */
+  --hf-radius-sm: 8px;
+  --hf-radius-md: 14px;
+  --hf-radius-lg: 20px;
+  --hf-radius-pill: 9999px;
+
+  /* Typography (HyperFrames deterministic bundled fonts) */
+  --hf-font-sans: "Inter", sans-serif;
+  --hf-font-bn: "Noto Sans Bengali", "Inter", sans-serif;
+  --hf-font-mono: "JetBrains Mono", monospace;
+
+  /* Type Scale (1080x1920) */
+  --hf-text-hud: 22px;
+  --hf-text-body: 32px;
+  --hf-text-caption: 52px;
+  --hf-text-title: 72px;
+  --hf-text-hero: 104px;
+
+  /* Motion */
+  --hf-ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+  --hf-dur-fast: 150ms;
+  --hf-dur-base: 300ms;
+  --hf-dur-draw: 700ms;
+}

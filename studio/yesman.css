@@ -1,0 +1,265 @@
+/* ==========================================================================
+   STOP YES-MAN AI — PAPER-DIAGRAM OVERLAYS & SETTINGS UI MOCKUP
+   Uses tokens.css + components.css from neo-brutalist-paper
+   ========================================================================== */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--hf-paper);
+}
+
+/* Placeholder A-roll backdrop for preview (replaced by <video> aroll.mp4) */
+.ym-aroll-guide {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 30%, #27272a 0%, #18181b 70%, #09090b 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 290px;
+}
+
+.ym-face-guide {
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  border: 3px dashed rgba(255, 255, 255, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* Top 5 Step Dots */
+.ym-dots {
+  position: absolute;
+  top: 170px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 14px;
+  z-index: 40;
+}
+
+.ym-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2.5px solid #ffffff;
+  background: rgba(19, 19, 19, 0.45);
+}
+
+.ym-dot.is-filled {
+  background: #df2c1d;
+  border-color: #131313;
+}
+
+/* Scene 1 SVG Chat Bubbles ("Great idea!") */
+.ym-bubble {
+  position: absolute;
+  background: #f7f6f3;
+  color: #131313;
+  border: 3px solid #131313;
+  border-radius: 20px;
+  box-shadow: 4px 5px 0px #131313;
+  padding: 14px 24px;
+  font-family: var(--hf-font-sans);
+  font-size: 32px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 30;
+}
+
+/* Scene 1 Generic News Headline Card */
+.ym-news-card {
+  position: absolute;
+  left: 100px;
+  right: 100px;
+  top: 760px;
+  background: #f7f6f3;
+  color: #131313;
+  border: 3px solid #131313;
+  border-radius: 16px;
+  box-shadow: 6px 8px 0px #131313;
+  padding: 28px 32px;
+  z-index: 32;
+}
+
+.ym-news-card__meta {
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  font-weight: 700;
+  color: #df2c1d;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.ym-news-card__title {
+  font-family: var(--hf-font-sans);
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.18;
+}
+
+/* Prompt Card Component (x 120-800 -> width ~740px centered, y 700-1120) */
+.ym-prompt-card {
+  position: absolute;
+  left: 110px;
+  right: 130px;
+  top: 720px;
+  background: #f7f6f3;
+  color: #131313;
+  border: 3px solid #131313;
+  border-radius: 16px;
+  box-shadow: 6px 8px 0px #131313;
+  padding: 28px 32px;
+  z-index: 35;
+}
+
+.ym-prompt-card--addon {
+  border-color: #f2b544;
+  box-shadow: 6px 8px 0px #f2b544;
+}
+
+.ym-prompt-card__top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.ym-prompt-pill {
+  background: #df2c1d;
+  color: #ffffff;
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  font-weight: 800;
+  padding: 6px 16px;
+  border-radius: 9999px;
+}
+
+.ym-prompt-name {
+  font-family: var(--hf-font-serif);
+  font-style: italic;
+  font-size: 46px;
+  color: #df2c1d;
+  line-height: 1;
+}
+
+.ym-prompt-text {
+  font-family: var(--hf-font-mono);
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.32;
+  color: #131313;
+}
+
+/* Scene 9 Animated ChatGPT Settings UI Mockup */
+.ym-settings-screen {
+  position: absolute;
+  inset: 0;
+  background: var(--hf-paper);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 180px 70px 320px;
+}
+
+.ym-settings-win {
+  width: 100%;
+  background: #ffffff;
+  border: 3px solid #131313;
+  border-radius: 20px;
+  box-shadow: 8px 10px 0px #131313;
+  overflow: hidden;
+}
+
+.ym-settings-bar {
+  background: #131313;
+  color: #ffffff;
+  padding: 18px 26px;
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ym-settings-body {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ym-settings-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 22px;
+  border: 2.5px solid #131313;
+  border-radius: 12px;
+  background: #fef2f2;
+  font-family: var(--hf-font-sans);
+  font-size: 28px;
+  font-weight: 800;
+  color: #df2c1d;
+}
+
+.ym-settings-box {
+  border: 2.5px solid #131313;
+  border-radius: 14px;
+  padding: 20px;
+  background: #f7f6f3;
+  font-family: var(--hf-font-mono);
+  font-size: 28px;
+  line-height: 1.38;
+  color: #131313;
+}
+
+.ym-save-btn {
+  align-self: flex-end;
+  background: #df2c1d;
+  color: #ffffff;
+  border: 2.5px solid #131313;
+  border-radius: 12px;
+  padding: 12px 28px;
+  font-family: var(--hf-font-sans);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* 3-word Karaoke Captions at ~y 1200 */
+.ym-caption-wrap {
+  position: absolute;
+  top: 1185px;
+  left: 90px;
+  right: 110px;
+  display: flex;
+  justify-content: center;
+  z-index: 45;
+}
+
+.ym-caption-pill {
+  background: #f7f6f3;
+  border: 3px solid #131313;
+  border-radius: 16px;
+  box-shadow: 4px 5px 0px #131313;
+  padding: 14px 28px;
+  font-family: var(--hf-font-sans);
+  font-size: 48px;
+  font-weight: 800;
+  text-align: center;
+}

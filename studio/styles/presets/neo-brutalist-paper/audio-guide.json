@@ -1,0 +1,42 @@
+{
+  "note": "Reference MP4s in style referene/ contain video-only streams; sound palette and loudness targets below are recommended defaults matched to the measured visual event rhythm.",
+  "loudness": {
+    "targetLufs": -14,
+    "truePeakDb": -1.0,
+    "voiceoverDuckMusicDb": -16
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "defaultVoice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "cadence": "Fast, punchy conversational pacing matching 0.43s median visual hold."
+  },
+  "sfxCues": {
+    "scene_transition": {
+      "trigger": "sceneTransition()",
+      "sound": "Crisp paper slide / soft air whoosh",
+      "gainDb": -12
+    },
+    "card_pop": {
+      "trigger": "popIn() / staggerCards()",
+      "sound": "Tight tactile pop / mechanical switch click",
+      "gainDb": -14
+    },
+    "stamp_slam": {
+      "trigger": "stampSlam()",
+      "sound": "Low-mid punchy thud + crisp paper slap",
+      "gainDb": -8
+    },
+    "ui_complete": {
+      "trigger": "SENT / OPENED / DROPPED / checkmark badges",
+      "sound": "Subtle warm marimba / UI confirmation ding",
+      "gainDb": -12
+    },
+    "terminal_type": {
+      "trigger": "Terminal command typing",
+      "sound": "Soft mechanical keystroke clicks",
+      "gainDb": -18
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "defaultPreset": "neo-brutalist-paper",
+  "presets": [
+    {
+      "id": "neo-brutalist-paper",
+      "name": "Neo-Brutalist Paper",
+      "description": "Warm off-white dot-matrix paper canvas, crisp white cards with 3px black borders and hard offset shadows, signal-red emphasis, and continuous no-hard-cut motion.",
+      "bestFor": [
+        "AI & tech explainers",
+        "Checklists & step-by-step guides",
+        "Kinetic typography & UI card reels",
+        "Promo offer cards"
+      ],
+      "aspectRatio": "9:16",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "look": {
+        "paper": "#e6e4df",
+        "surface": "#ffffff",
+        "ink": "#141414",
+        "accent": "#e13022",
+        "luma": "195.9-205.8",
+        "saturation": "0.035-0.05",
+        "warmth": "6.4-7.0"
+      },
+      "typography": {
+        "sans": "Inter",
+        "serifEmphasis": "Playfair Display",
+        "mono": "JetBrains Mono",
+        "bengali": "Noto Sans Bengali"
+      },
+      "pacing": {
+        "hardCuts": 0,
+        "medianHoldSec": 0.43,
+        "maxHoldSec": 0.93
+      },
+      "paths": {
+        "tokens": "./styles/presets/neo-brutalist-paper/tokens.css",
+        "components": "./styles/presets/neo-brutalist-paper/components.css",
+        "motion": "./styles/presets/neo-brutalist-paper/motion.js",
+        "audioGuide": "./styles/presets/neo-brutalist-paper/audio-guide.json",
+        "styleGuide": "./styles/presets/neo-brutalist-paper/STYLE_GUIDE.md"
+      },
+      "referenceDir": "style referene/neo-brutalist-paper"
+    },
+    {
+      "id": "dark-isometric-tech",
+      "name": "Dark Isometric Tech",
+      "description": "Deep obsidian canvas with isometric wireframe grid, dark glass stepper HUD, neon-lime marker highlights, cyan/amber route animations, and bare floating captions with blurred upcoming words.",
+      "bestFor": [
+        "How-it-works & system architecture explainers",
+        "Algorithms, routing & logistics breakdowns",
+        "Dark-mode developer & AI reels",
+        "Data-driven storytelling"
+      ],
+      "aspectRatio": "9:16",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "look": {
+        "ground": "#0a0d12",
+        "surface": "rgba(20, 25, 35, 0.88)",
+        "ink": "#f8fafc",
+        "accent": "#a3e635",
+        "secondaryAccent": "#38bdf8",
+        "luma": "36.4",
+        "contrast": "41.4",
+        "saturation": "0.341",
+        "warmth": "-6.9"
+      },
+      "typography": {
+        "sans": "Inter",
+        "mono": "JetBrains Mono",
+        "bengali": "Noto Sans Bengali"
+      },
+      "pacing": {
+        "hardCuts": 6,
+        "medianHoldSec": 0.63,
+        "maxHoldSec": 2.77
+      },
+      "audio": {
+        "measuredLufs": -12.1,
+        "samplePeakDb": -0.3
+      },
+      "paths": {
+        "tokens": "./styles/presets/dark-isometric-tech/tokens.css",
+        "components": "./styles/presets/dark-isometric-tech/components.css",
+        "motion": "./styles/presets/dark-isometric-tech/motion.js",
+        "audioGuide": "./styles/presets/dark-isometric-tech/audio-guide.json",
+        "styleGuide": "./styles/presets/dark-isometric-tech/STYLE_GUIDE.md"
+      },
+      "referenceDir": "style referene/new-sample-2"
+    }
+  ]
+}

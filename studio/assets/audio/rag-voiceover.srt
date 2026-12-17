@@ -1,0 +1,56 @@
+1
+00:00:00,050 --> 00:00:02,212
+Six types of rag, in one minute.
+
+2
+00:00:02,212 --> 00:00:04,462
+Semantic rag — the default.
+
+3
+00:00:04,462 --> 00:00:08,650
+Turns your question into a vector and finds text with similar meaning.
+
+4
+00:00:08,650 --> 00:00:13,300
+Hybrid rag — adds keyword search like B M twenty-five on top.
+
+5
+00:00:13,300 --> 00:00:19,387
+So when you search for X one-seventy, it finds the exact code, not just something that sounds similar.
+
+6
+00:00:19,387 --> 00:00:26,075
+Graph rag — builds a knowledge graph of people, places and ideas, then summarises clusters of them.
+
+7
+00:00:26,075 --> 00:00:31,787
+That's how it answers big-picture questions like "what are the main themes across all these documents?"
+
+8
+00:00:31,787 --> 00:00:36,137
+Corrective rag — a small evaluator grades what was retrieved.
+
+9
+00:00:36,137 --> 00:00:39,062
+Good results get trimmed to the useful parts.
+
+10
+00:00:39,062 --> 00:00:42,662
+Bad results get thrown out, and it searches the web instead.
+
+11
+00:00:42,662 --> 00:00:53,237
+Self-rag — the model itself is trained to decide when to retrieve, whether each passage is relevant, and whether its own answer is actually supported by the source.
+
+12
+00:00:53,237 --> 00:01:04,200
+Agentic rag — an agent plans the search: picks which tools or databases to query, runs multiple searches, and keeps going until it has enough to answer.
+
+13
+00:01:04,200 --> 00:01:06,025
+Which one are you using in production?
+
+14
+00:01:06,025 --> 00:01:07,062
+Comment below.
+

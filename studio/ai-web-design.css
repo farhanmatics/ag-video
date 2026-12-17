@@ -1,0 +1,387 @@
+/* ==========================================================================
+   AI WEBSITE DESIGN TOOLS — NEO-BRUTALIST PAPER REEL (9:16)
+   ========================================================================== */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--hf-paper);
+}
+
+.aw-stage {
+  position: absolute;
+  top: 185px;
+  left: 64px;
+  right: 120px;
+  bottom: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.aw-scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 18px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.aw-title {
+  font-family: var(--hf-font-sans);
+  font-size: 68px;
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-align: center;
+  margin: 0;
+  color: var(--hf-ink);
+}
+
+.aw-sub {
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--hf-ink-muted);
+  text-align: center;
+}
+
+.aw-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #df2c1d;
+  color: #ffffff;
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  font-weight: 800;
+  padding: 8px 18px;
+  border-radius: 9999px;
+}
+
+.aw-pill--dark {
+  background: #131313;
+  color: #f7f6f3;
+}
+
+.aw-pill--amber {
+  background: #f2b544;
+  color: #131313;
+  border: 2.5px solid #131313;
+}
+
+.aw-tool-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.aw-tool-name {
+  font-family: var(--hf-font-serif);
+  font-style: italic;
+  font-size: 56px;
+  color: #df2c1d;
+  line-height: 1;
+}
+
+/* Generic AI Website Clones (Scene 1) */
+.aw-clone-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.aw-clone-card {
+  background: #f5efe6;
+  border: 3px solid #131313;
+  border-radius: 16px;
+  box-shadow: 5px 6px 0px #131313;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.aw-clone-kicker {
+  font-family: var(--hf-font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  color: #8b5cf6;
+  letter-spacing: 0.08em;
+}
+
+.aw-clone-h {
+  font-family: var(--hf-font-serif);
+  font-style: italic;
+  font-size: 28px;
+  line-height: 1.1;
+  color: #131313;
+}
+
+.aw-clone-bars {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.aw-clone-bar {
+  flex: 1;
+  height: 36px;
+  background: #ffffff;
+  border: 2px solid #d6cfc2;
+  border-radius: 8px;
+}
+
+.aw-tool-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.aw-chip {
+  background: #ffffff;
+  border: 2.5px solid #131313;
+  border-radius: 9999px;
+  box-shadow: 3px 4px 0px #131313;
+  padding: 10px 20px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #131313;
+}
+
+/* Media Frames */
+.aw-media-frame {
+  width: 100%;
+  background: #131313;
+  border: 3.5px solid #131313;
+  border-radius: 18px;
+  box-shadow: 7px 9px 0px #131313;
+  overflow: hidden;
+  position: relative;
+}
+
+.aw-media-frame img,
+.aw-media-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Animated Mockup Panels */
+.aw-split {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 16px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.aw-term {
+  background: #131313;
+  color: #f7f6f3;
+  border: 3px solid #131313;
+  border-radius: 16px;
+  box-shadow: 5px 6px 0px #df2c1d;
+  padding: 18px 20px;
+  font-family: var(--hf-font-mono);
+  font-size: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.aw-term__cmd {
+  color: #f2b544;
+  font-weight: 700;
+}
+
+.aw-term__ok {
+  color: #4ade80;
+  font-size: 20px;
+}
+
+.aw-phone {
+  background: #ffffff;
+  border: 3px solid #131313;
+  border-radius: 18px;
+  box-shadow: 5px 6px 0px #131313;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.aw-phone__bar {
+  font-family: var(--hf-font-mono);
+  font-size: 18px;
+  font-weight: 800;
+  color: #16a34a;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #e5e5e5;
+  padding-bottom: 6px;
+}
+
+.aw-phone__block {
+  height: 28px;
+  border-radius: 6px;
+  background: #f3f4f6;
+  border: 1.5px solid #131313;
+}
+
+/* DESIGN.md Drop Mockup (Scene 4) */
+.aw-drop-card {
+  width: 100%;
+  background: #ffffff;
+  border: 3px solid #131313;
+  border-radius: 18px;
+  box-shadow: 6px 8px 0px #131313;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.aw-drop-file {
+  background: #131313;
+  color: #f2b544;
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  font-weight: 800;
+  padding: 12px 20px;
+  border-radius: 12px;
+}
+
+.aw-drop-arrow {
+  font-size: 32px;
+  font-weight: 800;
+  color: #df2c1d;
+}
+
+.aw-drop-prompt {
+  font-family: var(--hf-font-mono);
+  font-size: 23px;
+  font-weight: 700;
+  color: #131313;
+}
+
+/* Before / After Side-by-Side (Scene 6) */
+.aw-ba-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  width: 100%;
+}
+
+.aw-ba-col {
+  border: 3.5px solid #131313;
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.aw-ba-col--before {
+  background: #f5efe6;
+  box-shadow: 6px 7px 0px #78716c;
+}
+
+.aw-ba-col--after {
+  background: #131313;
+  color: #f7f6f3;
+  box-shadow: 6px 7px 0px #df2c1d;
+}
+
+.aw-ba-tag {
+  font-family: var(--hf-font-mono);
+  font-size: 20px;
+  font-weight: 800;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  align-self: flex-start;
+}
+
+.aw-ba-tag--bad {
+  background: #e7e0d3;
+  color: #57534e;
+}
+
+.aw-ba-tag--good {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.aw-ba-preview {
+  border: 2px solid currentColor;
+  border-radius: 12px;
+  padding: 18px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Recap Grid (Scene 7) */
+.aw-recap-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.aw-recap-row {
+  background: #f7f6f3;
+  border: 3px solid #131313;
+  border-radius: 14px;
+  box-shadow: 4px 5px 0px #131313;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 30px;
+  font-weight: 800;
+  color: #131313;
+}
+
+.hf-caption-wrap {
+  bottom: 350px;
+  left: 64px;
+  right: 120px;
+}
+
+.hf-caption-pill {
+  font-size: 48px;
+  padding: 14px 30px;
+}
+
+.aw-handle {
+  position: absolute;
+  bottom: 285px;
+  left: 64px;
+  right: 120px;
+  text-align: center;
+  font-family: var(--hf-font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--hf-ink-muted);
+  z-index: 40;
+}

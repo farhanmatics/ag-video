@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Chef LLM — Cover</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/components.css" />
+    <style>
+      html, body, #root {
+        margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden;
+      }
+      .cover-safe {
+        position: absolute; top: 420px; left: 64px; right: 64px; height: 1080px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+        text-align: center;
+      }
+      .cover-title {
+        font-size: 104px; font-weight: 800; line-height: 1.04; letter-spacing: -0.03em; margin: 0; color: var(--hf-ink);
+      }
+      .cover-sub {
+        font-family: var(--hf-font-mono); font-size: 30px; font-weight: 700; color: var(--hf-ink-muted);
+      }
+      .cover-pills {
+        display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="dt-canvas" data-composition-id="main" data-start="0" data-duration="0.1" data-width="1080" data-height="1920" data-fps="30">
+      <main class="cover-safe">
+        <div class="dt-chip" style="border-color: var(--hf-lime); color: var(--hf-lime); font-size: 28px;">HOW LLMs ACTUALLY WORK</div>
+        <h1 class="cover-title">Chef <span class="dt-marker">LLM</span> 🍳</h1>
+        <div id="cover-chef"></div>
+        <div class="cover-pills">
+          <span class="dt-chip" style="border-color: var(--hf-lime);">Tokens</span>
+          <span class="dt-chip" style="border-color: var(--hf-cyan);">GPU</span>
+          <span class="dt-chip" style="border-color: var(--hf-amber);">KV Cache</span>
+          <span class="dt-chip" style="border-color: var(--hf-coral);">PagedAttention</span>
+        </div>
+        <div class="cover-sub">@learn.with.han</div>
+      </main>
+    </div>
+    <script type="module">
+      import { headChefSvg } from "./chef-characters.js";
+      document.getElementById("cover-chef").innerHTML = headChefSvg("stressed", 290);
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

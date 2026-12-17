@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <title>5 AI Jobs for 2027 — Instagram 4:5 (v2 B-Roll)</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/components.css" />
+    <link rel="stylesheet" href="./ai-jobs-2027.css" />
+    <link rel="stylesheet" href="./ai-jobs-2027-ig-4x5.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      class="hf-paper-bg"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="121.00"
+      data-width="1080"
+      data-height="1350"
+      data-fps="30"
+    >
+      <!-- Human Voiceover (v2) + Lo-fi Bed (7% volume) -->
+      <audio id="voiceover" src="./assets/audio/ai-jobs-2027-voiceover-v2.mp3" data-start="0" data-duration="119.40" data-volume="1"></audio>
+      <audio id="bgm" src="./assets/audio/lofi-music-background-hits-352712.mp3" data-start="0" data-duration="121.00" data-volume="0.07"></audio>
+
+      <!-- Earshot Transition SFX -->
+      <audio id="sfx-c0" src="./assets/sfx/earshot/card_click.wav" data-start="0.30" data-duration="0.29" data-volume="0.40"></audio>
+      <audio id="sfx-bass" src="./assets/sfx/earshot/low_bass_hit.wav" data-start="4.60" data-duration="0.24" data-volume="0.65"></audio>
+      <audio id="sfx-w1" src="./assets/sfx/earshot/whoosh.wav" data-start="8.05" data-duration="0.30" data-volume="0.45"></audio>
+      <audio id="sfx-w2" src="./assets/sfx/earshot/whoosh.wav" data-start="21.00" data-duration="0.30" data-volume="0.50"></audio>
+      <audio id="sfx-w3" src="./assets/sfx/earshot/whoosh.wav" data-start="37.10" data-duration="0.30" data-volume="0.50"></audio>
+      <audio id="sfx-w4" src="./assets/sfx/earshot/whoosh.wav" data-start="51.10" data-duration="0.30" data-volume="0.50"></audio>
+      <audio id="sfx-c1" src="./assets/sfx/earshot/card_click.wav" data-start="61.92" data-duration="0.29" data-volume="0.50"></audio>
+      <audio id="sfx-w5" src="./assets/sfx/earshot/whoosh.wav" data-start="69.55" data-duration="0.30" data-volume="0.50"></audio>
+      <audio id="sfx-w6" src="./assets/sfx/earshot/whoosh.wav" data-start="84.60" data-duration="0.30" data-volume="0.50"></audio>
+      <audio id="sfx-warn" src="./assets/sfx/earshot/warning_ping.wav" data-start="95.54" data-duration="0.49" data-volume="0.45"></audio>
+      <audio id="sfx-w7" src="./assets/sfx/earshot/whoosh.wav" data-start="99.15" data-duration="0.30" data-volume="0.50"></audio>
+      <audio id="sfx-save" src="./assets/sfx/earshot/save_click.wav" data-start="108.32" data-duration="0.32" data-volume="0.50"></audio>
+
+      <!-- Subtle Animated Background Trend Graph -->
+      <svg class="aj-bg-graph" viewBox="0 0 1080 1350" preserveAspectRatio="none">
+        <line x1="0" y1="360" x2="1080" y2="360" stroke="#131313" stroke-width="1.5" stroke-dasharray="6 8" />
+        <line x1="0" y1="680" x2="1080" y2="680" stroke="#131313" stroke-width="1.5" stroke-dasharray="6 8" />
+        <line x1="0" y1="1000" x2="1080" y2="1000" stroke="#131313" stroke-width="1.5" stroke-dasharray="6 8" />
+        <path
+          id="bg-trend-line"
+          d="M -40 1080 Q 220 990 380 840 T 680 620 T 1120 240"
+          fill="none"
+          stroke="#df2c1d"
+          stroke-width="5"
+          stroke-dasharray="16 12"
+        />
+        <circle class="bg-node" cx="220" cy="960" r="12" fill="#f2b544" stroke="#131313" stroke-width="3" />
+        <circle class="bg-node" cx="460" cy="770" r="14" fill="#df2c1d" stroke="#131313" stroke-width="3" />
+        <circle class="bg-node" cx="720" cy="570" r="16" fill="#f2b544" stroke="#131313" stroke-width="3" />
+        <circle class="bg-node" cx="940" cy="350" r="18" fill="#df2c1d" stroke="#131313" stroke-width="3" />
+      </svg>
+
+      <div class="hf-top-progress"><div id="top-progress-fill" class="hf-top-progress__fill"></div></div>
+
+      <div class="hf-hud">
+        <div id="hud-breadcrumb" class="hf-hud__breadcrumb" data-layout-allow-safe-zone>// ep 0/5 · intro · +1,000% role</div>
+        <div class="hf-step-dots">
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+        </div>
+      </div>
+
+      <main class="aj-stage">
+        <!-- SCENE 1: HOOK + FRAMED B-ROLL -->
+        <section id="scene-1" class="aj-scene" style="gap: 8px;">
+          <div class="aj-pill aj-pill--dark">AI JOBS 2027 · SERIES EP 0/5</div>
+          <h1 class="aj-title" style="font-size: 42px;">Everyone says AI is coming for <span class="hf-emphasis">your job.</span></h1>
+          <div class="aj-broll-frame" style="max-width: 390px; max-height: 205px;">
+            <video src="./assets/video/aijobs-s1-broll.mp4" data-start="0" data-duration="8.05" muted playsinline></video>
+          </div>
+          <div class="aj-strike-card" style="padding: 9px 14px; font-size: 21px;">"AI will replace your job..."<span id="s1-strike-line" class="aj-strike-line"></span></div>
+          <div id="s1-but" class="aj-kicker-text" style="font-size: 24px;">But one AI job's postings grew</div>
+          <div id="s1-slam" class="aj-slam-stat" style="padding: 12px 18px;">
+            <div class="aj-slam-stat__num" style="font-size: 56px;">+1,000%</div>
+            <div class="aj-slam-stat__sub" style="font-size: 16px;">US JOB POSTINGS (JAN–AUG 2026) · LIGHTCAST / FORTUNE</div>
+          </div>
+          <div id="s1-which" class="aj-title" style="font-size: 28px;">Which one? <span style="color:#df2c1d;">&darr;</span></div>
+        </section>
+
+        <!-- SCENE 2: RELATABLE / CONTEXT + FRAMED B-ROLL -->
+        <section id="scene-2" class="aj-scene" style="gap: 10px;">
+          <h2 class="aj-title" style="font-size: 44px;">Is Your Job <span class="hf-emphasis">Safe?</span></h2>
+          <div class="aj-broll-frame" style="max-width: 440px; max-height: 230px;">
+            <video src="./assets/video/aijobs-s2-broll.mp4" data-start="8.05" data-duration="12.95" muted playsinline></video>
+          </div>
+          <div id="s2-exp" class="aj-card" style="text-align:center; padding: 12px 16px;">
+            <div style="font-size:24px;font-weight:800;">15 Years Building Software</div>
+            <div style="font-size:18px;color:var(--hf-ink-muted);margin-top:4px;">Here is what the US job-posting data shows.</div>
+          </div>
+          <div id="s2-card" class="aj-card" style="text-align:center;background:#131313;color:#f7f6f3; padding: 12px 16px;">
+            <div style="font-size:30px;font-weight:900;">5 Jobs AI Is Creating</div>
+            <div style="font-family:var(--hf-font-mono);font-size:18px;color:#f2b544;margin-top:4px;">PROGRESS: 0 / 5 ROLES</div>
+          </div>
+        </section>
+
+        <!-- SCENE 3: 01 AI ENGINEER -->
+        <section id="scene-3" class="aj-scene">
+          <div class="aj-role-head">
+            <span class="aj-pill">01 / 05</span>
+            <span class="aj-role-name">AI Engineer</span>
+          </div>
+          <div id="s3-phone" class="aj-phone">
+            <div class="aj-phone__top"><span>BANKING APP · ASSISTANT</span><span>ONLINE ●</span></div>
+            <div id="s3-chat-feed" class="aj-chat-feed">
+              <div id="s3-chat-track" class="aj-chat-track">
+                <div id="s3-m1" class="aj-chat-user">Why was I charged twice?</div>
+                <div id="s3-m2" class="aj-chat-ai">Found duplicate #402. Refund initiated ✓</div>
+                <div id="s3-m3" class="aj-chat-user">When does it hit my card?</div>
+                <div id="s3-m4" class="aj-chat-ai">Within 24 hrs — receipt emailed.</div>
+                <div id="s3-m5" class="aj-chat-user">Thanks! Freeze physical card?</div>
+                <div id="s3-m6" class="aj-chat-ai">Done. Virtual card stays active ✓</div>
+              </div>
+              <div id="s3-typing" class="aj-chat-typing"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div id="s3-bars" class="aj-chart-card">
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>Python</span><span>71% of postings</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill" style="width:71%;"></div></div>
+            </div>
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>LLMs &amp; AI Models</span><span>66% of postings</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill aj-bar-fill--dark" style="width:66%;"></div></div>
+            </div>
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>Traditional ML Frameworks</span><span>10–16%</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill aj-bar-fill--amber" style="width:16%;"></div></div>
+            </div>
+            <div class="aj-data-card__src">Sources: InterviewStack (3,449) &amp; Heavybit (31) US postings</div>
+          </div>
+        </section>
+
+        <!-- SCENE 4: 02 INFERENCE ENGINEER -->
+        <section id="scene-4" class="aj-scene">
+          <div class="aj-role-head">
+            <span class="aj-pill">02 / 05</span>
+            <span class="aj-role-name">Inference Engineer</span>
+          </div>
+          <div id="s4-net" class="aj-card" style="padding:12px 16px;">
+            <svg viewBox="0 0 600 160" width="100%" height="120">
+              <rect x="16" y="15" width="150" height="46" rx="10" fill="#ffffff" stroke="#131313" stroke-width="3"/>
+              <text x="91" y="45" fill="#131313" font-size="20" font-weight="800" font-family="JetBrains Mono" text-anchor="middle">1M+ Users</text>
+              <rect x="16" y="95" width="150" height="46" rx="10" fill="#ffffff" stroke="#131313" stroke-width="3"/>
+              <text x="91" y="125" fill="#131313" font-size="20" font-weight="800" font-family="JetBrains Mono" text-anchor="middle">Prompts</text>
+              <path d="M170 38 L345 80 M170 118 L345 80" stroke="#df2c1d" stroke-width="4" stroke-dasharray="6 4"/>
+              <rect x="350" y="32" width="234" height="96" rx="14" fill="#131313" stroke="#131313" stroke-width="3"/>
+              <text x="467" y="74" fill="#f2b544" font-size="24" font-weight="800" font-family="Inter" text-anchor="middle">GPU Cluster</text>
+              <text x="467" y="106" fill="#f7f6f3" font-size="18" font-family="JetBrains Mono" text-anchor="middle">vLLM · TensorRT</text>
+            </svg>
+          </div>
+          <div id="s4-curve" class="aj-chart-card">
+            <div style="font-size:24px;font-weight:900;color:#df2c1d;">Owns Speed &amp; Cost / Token</div>
+            <div style="font-size:21px;font-weight:700;color:#131313;">Throughput · Latency · Memory · Hosted Models</div>
+            <div class="aj-data-card__src">AI Labs &amp; Big Tech · Source: Second Talent Role Guide</div>
+          </div>
+        </section>
+
+        <!-- SCENE 5: 03 FORWARD DEPLOYED ENGINEER -->
+        <section id="scene-5" class="aj-scene">
+          <div class="aj-role-head">
+            <span class="aj-pill">03 / 05</span>
+            <span class="aj-role-name">Forward Deployed Engineer</span>
+          </div>
+          <div id="s5-illu" class="aj-card" style="display:flex;align-items:center;justify-content:space-around;">
+            <div style="text-align:center;">
+              <div style="font-size:38px;">🏥 🏦</div>
+              <div style="font-family:var(--hf-font-mono);font-size:18px;font-weight:800;color:#df2c1d;margin-top:4px;">ON-SITE DEPLOYMENT</div>
+            </div>
+            <div style="font-size:24px;color:#131313;font-weight:900;">Engineer + Consultant</div>
+          </div>
+          <div id="s5-chart" class="aj-chart-card">
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>FDE US Postings Growth</span><span style="color:#df2c1d;">+1,000%</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill" style="width:96%;"></div></div>
+            </div>
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>FDE Median Pay (US)</span><span>$188k / yr</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill aj-bar-fill--green" style="width:88%;"></div></div>
+            </div>
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>SWE Median Pay (US)</span><span>~$145k / yr</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill aj-bar-fill--dark" style="width:68%;"></div></div>
+            </div>
+            <div class="aj-data-card__src">Jan–Aug 2026 vs 2025 · Sources: Lightcast / Fortune &amp; CPO Magazine</div>
+          </div>
+        </section>
+
+        <!-- SCENE 6: 04 AI EVALUATION ENGINEER -->
+        <section id="scene-6" class="aj-scene">
+          <div class="aj-role-head">
+            <span class="aj-pill">04 / 05</span>
+            <span class="aj-role-name">AI Evaluation Engineer</span>
+          </div>
+          <div id="s6-exam" class="aj-exam">
+            <div style="font-family:var(--hf-font-mono);font-size:19px;font-weight:800;color:#df2c1d;">EXAMPLE · PRE-LAUNCH QA</div>
+            <div class="aj-exam-row"><span>Test 01 · Factual Accuracy</span><span style="color:#16a34a;">✓ PASS</span></div>
+            <div class="aj-exam-row" style="background:#fef2f2;border-color:#df2c1d;"><span>Test 02 · Hallucination Catch</span><span style="color:#df2c1d;">✗ CAUGHT</span></div>
+            <div class="aj-exam-row"><span>Test 03 · Safety &amp; Policy</span><span style="color:#16a34a;">✓ PASS</span></div>
+          </div>
+          <div id="s6-orgs" class="aj-chip-row">
+            <span class="aj-chip">OpenAI</span>
+            <span class="aj-chip">Scale AI</span>
+          </div>
+          <div class="aj-data-card__src" style="text-align:center;">Hired by name · Source: Scale AI US Postings</div>
+        </section>
+
+        <!-- SCENE 7: 05 AI SECURITY ENGINEER -->
+        <section id="scene-7" class="aj-scene">
+          <div class="aj-role-head">
+            <span class="aj-pill">05 / 05</span>
+            <span class="aj-role-name">AI Security Engineer</span>
+          </div>
+          <div id="s7-vault" class="aj-card" style="display:flex;align-items:center;justify-content:center;gap:18px;">
+            <svg viewBox="0 0 100 100" width="68" height="68">
+              <path d="M50 8 L86 22 V50 C86 73 69 88 50 94 C31 88 14 73 14 50 V22 Z" fill="#fef2f2" stroke="#df2c1d" stroke-width="5"/>
+              <path d="M36 50 L46 60 L66 38" fill="none" stroke="#131313" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <div style="font-size:26px;font-weight:800;">The AI's Bodyguard</div>
+              <div style="font-size:20px;color:var(--hf-ink-muted);margin-top:4px;">Stops company data leaks</div>
+            </div>
+          </div>
+          <div id="s7-chart" class="aj-chart-card">
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>AI Security Postings</span><span style="color:#16a34a;">+268%</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill aj-bar-fill--green" style="width:94%;"></div></div>
+            </div>
+            <div class="aj-bar-row">
+              <div class="aj-bar-label"><span>Cybersecurity Postings</span><span style="color:#df2c1d;">−26%</span></div>
+              <div class="aj-bar-track"><div class="aj-bar-fill" style="width:26%;"></div></div>
+            </div>
+            <div class="aj-data-card__src">US postings Jan–Sep 2026 · Source: CyberSN / SecurityWeek</div>
+          </div>
+        </section>
+
+        <!-- SCENE 8: TAKEAWAY & VOTE -->
+        <section id="scene-8" class="aj-scene">
+          <div id="s8-takeaway" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;">
+            <h2 class="aj-title">AI Creates <span class="hf-emphasis">New Jobs</span></h2>
+            <div class="aj-card" style="font-size:26px;font-weight:700;line-height:1.35;">
+              People who learn to work with AI get there first.
+            </div>
+          </div>
+
+          <div id="s8-vote" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;">
+            <h2 class="aj-title" style="font-size:44px;">Which Episode <span class="hf-emphasis">First?</span></h2>
+            <div class="aj-vote-grid">
+              <div class="aj-vote-row"><span>1 · AI Engineer</span><span class="aj-pill">COMMENT 1</span></div>
+              <div class="aj-vote-row"><span>2 · Inference Engineer</span><span class="aj-pill">COMMENT 2</span></div>
+              <div class="aj-vote-row"><span>3 · Forward Deployed</span><span class="aj-pill">COMMENT 3</span></div>
+              <div class="aj-vote-row"><span>4 · AI Evaluation</span><span class="aj-pill">COMMENT 4</span></div>
+              <div class="aj-vote-row"><span>5 · AI Security</span><span class="aj-pill">COMMENT 5</span></div>
+            </div>
+            <div id="s8-follow-cta" class="aj-pill aj-pill--red" style="font-size:19px;padding:9px 18px;margin-top:4px;">
+              HOW TO PREPARE · FOLLOW FOR EP 1–5
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="hf-caption-wrap"><div id="caption-pill" class="hf-caption-pill"></div></div>
+      <div class="aj-handle" data-layout-allow-safe-zone>@learn.with.han</div>
+    </div>
+
+    <script type="module" src="./ai-jobs-2027-v2.js"></script>
+  </body>
+</html>

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <title>6 Types of RAG — Explainer Reel</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/components.css" />
+    <link rel="stylesheet" href="./rag-reel.css" />
+    <link rel="stylesheet" href="./rag-reel-ig-4x5.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      class="hf-paper-bg"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="68.63"
+      data-width="1080"
+      data-height="1350"
+      data-fps="30"
+    >
+      <!-- Audio Tracks -->
+      <audio
+        id="voiceover"
+        src="./assets/audio/rag-voiceover.mp3"
+        data-start="0"
+        data-duration="67.13"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="bgm"
+        src="./assets/audio/lofi-music-background-hits-352712.mp3"
+        data-start="0"
+        data-duration="68.63"
+        data-volume="0.09"
+      ></audio>
+
+      <!-- Top Progress Bar -->
+      <div class="hf-top-progress">
+        <div id="top-progress-fill" class="hf-top-progress__fill"></div>
+      </div>
+
+      <!-- Top HUD -->
+      <div class="hf-hud">
+        <div id="hud-breadcrumb" class="hf-hud__breadcrumb" data-layout-allow-safe-zone>// 01 · hook · 6 types of RAG</div>
+        <div class="hf-step-dots">
+          <span class="hf-step-dot is-active"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+        </div>
+      </div>
+
+      <!-- Main Safe-Zone Stage -->
+      <main class="stage">
+        <!-- SCENE 1: HOOK -->
+        <section id="scene-1" class="scene">
+          <div class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">AI ENGINEERING</span>
+              <span class="hf-step-tag__label">1 MIN GUIDE</span>
+            </div>
+            <h1 id="s1-title" class="scene-title scene-title--hook">
+              6 Types of <span class="hf-emphasis">RAG</span>
+            </h1>
+            <div id="s1-kicker" class="scene-kicker">RAG = look it up, then answer</div>
+          </div>
+
+          <div id="s1-grid" class="rag-grid">
+            <div class="rag-tile is-highlight"><span class="rag-tile__num">01</span><span class="rag-tile__label">Semantic</span></div>
+            <div class="rag-tile"><span class="rag-tile__num">02</span><span class="rag-tile__label">Hybrid</span></div>
+            <div class="rag-tile"><span class="rag-tile__num">03</span><span class="rag-tile__label">Graph</span></div>
+            <div class="rag-tile"><span class="rag-tile__num">04</span><span class="rag-tile__label">Corrective</span></div>
+            <div class="rag-tile"><span class="rag-tile__num">05</span><span class="rag-tile__label">Self-RAG</span></div>
+            <div class="rag-tile"><span class="rag-tile__num">06</span><span class="rag-tile__label">Agentic</span></div>
+          </div>
+
+          <div id="s1-pipe" class="hf-card" style="width: 100%; text-align: center; font-family: var(--hf-font-mono); font-size: 30px; font-weight: 700;">
+            Question &rarr; Retriever &rarr; LLM &rarr; Answer
+          </div>
+        </section>
+
+        <!-- SCENE 2: SEMANTIC RAG -->
+        <section id="scene-2" class="scene">
+          <div id="s2-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">1 · SEMANTIC</span>
+              <span class="hf-step-tag__label">MEANING &rarr; VECTORS</span>
+            </div>
+            <h2 class="scene-title">Semantic <span class="hf-emphasis">RAG</span></h2>
+          </div>
+
+          <div class="pipe">
+            <div id="s2-query" class="pipe-node">
+              <span class="pipe-node__title">Question</span>
+              <span class="pipe-node__meta">"Reset my router?"</span>
+            </div>
+            <div class="pipe-arrow"><span id="s2-flow-1" class="flow-dot"></span></div>
+            <div id="s2-vector" class="pipe-node">
+              <span class="pipe-node__title">Embedding</span>
+              <span class="pipe-node__meta">[0.12, -0.87, 0.44]</span>
+            </div>
+            <div class="pipe-arrow"></div>
+            <div id="s2-retriever" class="pipe-node pipe-node--active">
+              <span class="pipe-node__title">Vector Search</span>
+              <span class="pipe-node__meta">Similar meaning</span>
+            </div>
+          </div>
+
+          <div id="s2-docs" class="doc-row">
+            <div class="doc-card doc-card--win">
+              <span>Restarting your modem</span>
+              <span class="hf-pill hf-pill--red" style="font-size: 26px;">0.94 MATCH</span>
+            </div>
+            <div class="doc-card">
+              <span>Wi-Fi password guide</span>
+              <span class="mono-chip">0.61</span>
+            </div>
+            <div class="doc-card">
+              <span>Router LED status</span>
+              <span class="mono-chip">0.48</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 3: HYBRID RAG -->
+        <section id="scene-3" class="scene">
+          <div id="s3-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">2 · HYBRID</span>
+              <span class="hf-step-tag__label">VECTOR + BM25</span>
+            </div>
+            <h2 class="scene-title">Hybrid <span class="hf-emphasis">RAG</span></h2>
+          </div>
+
+          <div id="s3-query" class="pipe-node">
+            <span class="pipe-node__title">Search Query</span>
+            <span class="mono-chip mono-chip--accent" style="font-size: 32px;">X170</span>
+          </div>
+
+          <div class="split-lanes">
+            <div id="s3-lane-vector" class="lane-card lane-card--bad">
+              <span class="mono-chip">VECTOR</span>
+              <div style="font-size: 36px; font-weight: 800;">X710 Manual</div>
+              <div style="font-size: 30px; font-weight: 600; color: var(--hf-ink-muted);">Wrong part</div>
+              <span id="s3-x-badge" class="hf-stamp" style="font-size: 30px; padding: 8px 18px;">✗ WRONG</span>
+            </div>
+            <div id="s3-lane-bm25" class="lane-card lane-card--good">
+              <span class="mono-chip">BM25</span>
+              <div style="font-size: 36px; font-weight: 800;">X170 Spec Sheet</div>
+              <div style="font-size: 30px; font-weight: 600; color: var(--hf-ink-muted);">Exact code</div>
+              <span id="s3-check-badge" class="hf-pill hf-pill--green" style="font-size: 28px;">✓ EXACT</span>
+            </div>
+          </div>
+
+          <div id="s3-merge" class="pipe-node pipe-node--active">
+            <span class="pipe-node__title">Merged &rarr; LLM</span>
+            <span class="pipe-node__meta">X170 VERIFIED</span>
+          </div>
+        </section>
+
+        <!-- SCENE 4: GRAPH RAG -->
+        <section id="scene-4" class="scene">
+          <div id="s4-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">3 · GRAPH</span>
+              <span class="hf-step-tag__label">BIG-PICTURE</span>
+            </div>
+            <h2 class="scene-title">Graph <span class="hf-emphasis">RAG</span></h2>
+          </div>
+
+          <div id="s4-graph" class="graph-box">
+            <svg viewBox="0 0 760 250" width="100%" height="240">
+              <line class="g-edge" x1="120" y1="65" x2="290" y2="125" stroke="#141414" stroke-width="4" stroke-dasharray="220" />
+              <line class="g-edge" x1="120" y1="185" x2="290" y2="125" stroke="#141414" stroke-width="4" stroke-dasharray="220" />
+              <line class="g-edge" x1="290" y1="125" x2="470" y2="70" stroke="#141414" stroke-width="4" stroke-dasharray="220" />
+              <line class="g-edge" x1="290" y1="125" x2="470" y2="185" stroke="#141414" stroke-width="4" stroke-dasharray="220" />
+              <line class="g-edge" x1="470" y1="70" x2="640" y2="125" stroke="#141414" stroke-width="4" stroke-dasharray="220" />
+              <line class="g-edge" x1="470" y1="185" x2="640" y2="125" stroke="#141414" stroke-width="4" stroke-dasharray="220" />
+              <circle class="g-node" cx="120" cy="65" r="28" fill="#E13022" stroke="#141414" stroke-width="4" />
+              <circle class="g-node" cx="120" cy="185" r="24" fill="#FFFFFF" stroke="#141414" stroke-width="4" />
+              <circle class="g-node" cx="290" cy="125" r="32" fill="#2563EB" stroke="#141414" stroke-width="4" />
+              <circle class="g-node" cx="470" cy="70" r="26" fill="#FFFFFF" stroke="#141414" stroke-width="4" />
+              <circle class="g-node" cx="470" cy="185" r="26" fill="#16A34A" stroke="#141414" stroke-width="4" />
+              <circle class="g-node" cx="640" cy="125" r="30" fill="#E13022" stroke="#141414" stroke-width="4" />
+            </svg>
+            <div style="text-align: center; font-family: var(--hf-font-mono); font-size: 30px; font-weight: 700; color: var(--hf-ink-muted);">
+              PEOPLE · PLACES · IDEAS
+            </div>
+          </div>
+
+          <div id="s4-clusters" class="cluster-row">
+            <div class="cluster-card" style="border-color: var(--hf-accent);">Cluster A</div>
+            <div class="cluster-card" style="border-color: var(--hf-blue);">Cluster B</div>
+            <div class="cluster-card" style="border-color: var(--hf-green);">Cluster C</div>
+          </div>
+
+          <div id="s4-llm" class="pipe-node pipe-node--muted">
+            <span class="pipe-node__title">LLM</span>
+            <span class="pipe-node__meta">Merge summaries</span>
+          </div>
+
+          <div id="s4-answer" class="pipe-node pipe-node--active">
+            <span class="pipe-node__title">3 Main Themes</span>
+            <span class="pipe-node__meta">Whole collection</span>
+          </div>
+        </section>
+
+        <!-- SCENE 5: CORRECTIVE RAG -->
+        <section id="scene-5" class="scene">
+          <div id="s5-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">4 · CORRECTIVE</span>
+              <span class="hf-step-tag__label">GRADE &amp; FIX</span>
+            </div>
+            <h2 class="scene-title">Corrective <span class="hf-emphasis">RAG</span></h2>
+          </div>
+
+          <div id="s5-evaluator" class="pipe-node pipe-node--active">
+            <span class="pipe-node__title">Evaluator Node</span>
+            <span class="pipe-node__meta">Grades docs</span>
+          </div>
+
+          <div id="s5-good" class="lane-card lane-card--good" style="width: 100%;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="hf-pill hf-pill--green" style="font-size: 26px;">GOOD RESULT</span>
+              <span class="mono-chip">0.91</span>
+            </div>
+            <div style="font-size: 34px; font-weight: 800;">Trimmed to 2 key lines</div>
+          </div>
+
+          <div id="s5-bad" class="lane-card lane-card--bad" style="width: 100%;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="hf-pill hf-pill--red" style="font-size: 26px;">BAD RESULT</span>
+              <span class="mono-chip">TRASHED</span>
+            </div>
+            <div style="font-size: 34px; font-weight: 800;">Dropped &rarr; re-search</div>
+          </div>
+
+          <div id="s5-web" class="pipe-node">
+            <span class="pipe-node__title">🌐 Web Search</span>
+            <span class="hf-pill hf-pill--blue" style="font-size: 26px;">FRESH DOCS</span>
+          </div>
+        </section>
+
+        <!-- SCENE 6: SELF-RAG -->
+        <section id="scene-6" class="scene">
+          <div id="s6-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">5 · SELF-RAG</span>
+              <span class="hf-step-tag__label">SELF-CRITIQUE</span>
+            </div>
+            <h2 class="scene-title">Self-<span class="hf-emphasis">RAG</span></h2>
+          </div>
+
+          <div id="s6-llm" class="hf-window" style="width: 100%;">
+            <div class="hf-window__bar">
+              <div class="hf-window__dots">
+                <span class="hf-window__dot hf-window__dot--red"></span>
+                <span class="hf-window__dot hf-window__dot--amber"></span>
+                <span class="hf-window__dot hf-window__dot--green"></span>
+              </div>
+              <span style="font-family: var(--hf-font-mono); font-size: 28px; font-weight: 700;">INSIDE THE LLM</span>
+            </div>
+            <div style="padding: 28px;">
+              <div class="token-grid">
+                <div id="s6-tok-1" class="token-badge"><span>[Retrieve?]</span><span class="hf-pill hf-pill--green" style="font-size: 26px;">✓</span></div>
+                <div id="s6-tok-2" class="token-badge"><span>[Relevant?]</span><span class="hf-pill hf-pill--green" style="font-size: 26px;">✓</span></div>
+                <div id="s6-tok-3" class="token-badge"><span>[Supported?]</span><span class="hf-pill hf-pill--green" style="font-size: 26px;">✓</span></div>
+                <div id="s6-tok-4" class="token-badge"><span>[Useful?]</span><span class="hf-pill hf-pill--green" style="font-size: 26px;">✓</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 7: AGENTIC RAG -->
+        <section id="scene-7" class="scene">
+          <div id="s7-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">6 · AGENTIC</span>
+              <span class="hf-step-tag__label">PLAN &amp; REPEAT</span>
+            </div>
+            <h2 class="scene-title">Agentic <span class="hf-emphasis">RAG</span></h2>
+          </div>
+
+          <div id="s7-agent" class="pipe-node pipe-node--active">
+            <span class="pipe-node__title">Agent Planner</span>
+            <span class="pipe-node__meta">Loop &times; 3</span>
+          </div>
+
+          <!-- Animated Loop Arrow -->
+          <svg viewBox="0 0 760 72" width="100%" height="64">
+            <path
+              id="s7-loop-path"
+              d="M 140 12 C 140 58, 620 58, 620 12"
+              fill="none"
+              stroke="#E13022"
+              stroke-width="6"
+              stroke-linecap="round"
+              stroke-dasharray="600"
+            />
+            <polygon points="140,4 126,24 154,24" fill="#E13022" />
+            <text x="380" y="34" text-anchor="middle" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#141414">
+              REPEAT UNTIL ENOUGH
+            </text>
+          </svg>
+
+          <div id="s7-tools" class="tool-row">
+            <div class="tool-box">🗄️<br />Database</div>
+            <div class="tool-box">🌐<br />Web</div>
+            <div class="tool-box">🔌<br />API</div>
+          </div>
+
+          <div id="s7-loop" class="hf-card" style="width: 100%; font-family: var(--hf-font-mono); font-size: 30px; font-weight: 700; line-height: 1.45;">
+            <div>✓ Search 1: Internal docs</div>
+            <div>✓ Search 2: Live API</div>
+            <div>✓ Search 3: Enough context</div>
+          </div>
+
+          <div id="s7-answer" class="pipe-node">
+            <span class="pipe-node__title">Final Answer</span>
+            <span class="hf-pill hf-pill--green" style="font-size: 26px;">DONE</span>
+          </div>
+        </section>
+
+        <!-- SCENE 8: RECAP & CTA -->
+        <section id="scene-8" class="scene">
+          <div id="s8-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">RECAP</span>
+              <span class="hf-step-tag__label">6 TYPES OF RAG</span>
+            </div>
+            <h2 class="scene-title">Which one do <span class="hf-emphasis">you</span> use?</h2>
+          </div>
+
+          <div id="s8-grid" class="rag-grid">
+            <div class="rag-tile is-highlight"><span class="rag-tile__num">01</span><span class="rag-tile__label">Semantic</span></div>
+            <div class="rag-tile is-highlight"><span class="rag-tile__num">02</span><span class="rag-tile__label">Hybrid</span></div>
+            <div class="rag-tile is-highlight"><span class="rag-tile__num">03</span><span class="rag-tile__label">Graph</span></div>
+            <div class="rag-tile is-highlight"><span class="rag-tile__num">04</span><span class="rag-tile__label">Corrective</span></div>
+            <div class="rag-tile is-highlight"><span class="rag-tile__num">05</span><span class="rag-tile__label">Self-RAG</span></div>
+            <div class="rag-tile is-highlight"><span class="rag-tile__num">06</span><span class="rag-tile__label">Agentic</span></div>
+          </div>
+
+          <div id="s8-cta" class="cta-box">💬 COMMENT BELOW</div>
+        </section>
+      </main>
+
+      <!-- Bottom Word-by-Word Caption Pill -->
+      <div class="hf-caption-wrap">
+        <div id="caption-pill" class="hf-caption-pill"></div>
+      </div>
+
+      <!-- Real Handle -->
+      <div class="hf-handle" data-layout-allow-safe-zone>@learn.with.han</div>
+    </div>
+
+    <script type="module" src="./rag-reel.js"></script>
+  </body>
+</html>

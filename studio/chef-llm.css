@@ -1,0 +1,220 @@
+/* ==========================================================================
+   CHEF LLM — DARK ISOMETRIC TECH STYLES (9:16)
+   ========================================================================== */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--hf-ground);
+  font-family: var(--hf-font-sans);
+}
+
+.stage {
+  position: absolute;
+  top: 195px;
+  left: 64px;
+  right: 130px;
+  bottom: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 18px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scene-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: center;
+}
+
+.ch-kicker {
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--hf-ink-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ch-title {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--hf-ink);
+  margin: 0;
+}
+
+.ch-sub {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--hf-ink-muted);
+}
+
+.token-row {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.token-chip {
+  background: #ffffff;
+  color: #131313;
+  border: 3px solid #131313;
+  border-radius: 14px;
+  padding: 16px 26px;
+  font-family: var(--hf-font-mono);
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.token-chip--lime {
+  background: var(--hf-lime);
+}
+
+.token-chip--cyan {
+  background: var(--hf-cyan);
+}
+
+.plate-row {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.plate-card {
+  background: var(--hf-surface);
+  border: var(--hf-border-hairline);
+  border-radius: 16px;
+  padding: 20px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.plate-card--win {
+  border: 2.5px solid var(--hf-lime);
+  background: rgba(163, 230, 53, 0.14);
+}
+
+/* 300 Mini Cooks Grid (20 cols x 15 rows = 300) */
+.gpu-grid {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 4px;
+  width: 100%;
+  padding: 14px;
+  background: var(--hf-surface);
+  border: var(--hf-border-hairline);
+  border-radius: 18px;
+}
+
+/* Oversized Empty Shelves (Scene 10) */
+.shelf-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.shelf-row {
+  height: 74px;
+  border: 2px dashed rgba(255, 255, 255, 0.28);
+  border-radius: 12px;
+  background: rgba(156, 163, 175, 0.08);
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+}
+
+.shelf-tiny-box {
+  width: 72px;
+  height: 50px;
+  background: #f2b544;
+  border: 2.5px solid #131313;
+  border-radius: 8px;
+  color: #131313;
+  font-family: var(--hf-font-mono);
+  font-size: 20px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PagedAttention Compact Boxes (Scene 11) */
+.paged-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  width: 100%;
+  padding: 18px;
+  background: var(--hf-surface);
+  border: var(--hf-border-hairline);
+  border-radius: 18px;
+}
+
+.paged-box {
+  height: 64px;
+  border-radius: 10px;
+  border: 2.5px solid #131313;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  font-weight: 800;
+  color: #131313;
+}
+
+.stamp-red {
+  display: inline-block;
+  background: #df2c1d;
+  color: #ffffff;
+  border: 3px solid #131313;
+  border-radius: 14px;
+  padding: 14px 28px;
+  font-size: 46px;
+  font-weight: 800;
+  transform: rotate(-4deg);
+}
+
+.dt-caption-wrap {
+  bottom: 330px;
+  left: 64px;
+  right: 130px;
+}
+
+.dt-caption {
+  font-size: 54px;
+}
+
+.dt-brand-pill {
+  bottom: 220px;
+  font-family: var(--hf-font-mono);
+}

@@ -1,0 +1,398 @@
+/* ==========================================================================
+   6 TYPES OF RAG — SCENE & DIAGRAM STYLES (V2: SCALED UP, 56PX CAPTIONS)
+   Safe zone: x 60..950, y 165..1510 (captions at bottom: 410px)
+   ========================================================================== */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--hf-paper);
+}
+
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+}
+
+/* Captions: 56px bold, cleanly above 400px bottom safe zone */
+.hf-caption-wrap {
+  bottom: 410px;
+  left: 60px;
+  right: 130px;
+}
+
+.hf-caption-pill {
+  font-size: 56px;
+  line-height: 1.18;
+  padding: 18px 34px;
+  border-radius: 22px;
+}
+
+.hf-handle {
+  position: absolute;
+  bottom: 350px;
+  left: 60px;
+  right: 130px;
+  text-align: center;
+  font-family: var(--hf-font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--hf-ink-muted);
+  letter-spacing: 0.03em;
+  z-index: 40;
+}
+
+/* Stage fills middle of frame (y: 165..1380) */
+.stage {
+  position: absolute;
+  top: 165px;
+  left: 60px;
+  right: 130px;
+  bottom: 545px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 20px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Scene Headers */
+.scene-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.hf-step-tag__pill {
+  font-size: 28px;
+  padding: 10px 24px;
+}
+
+.hf-step-tag__label {
+  font-size: 28px;
+}
+
+.scene-title {
+  font-family: var(--hf-font-sans);
+  font-size: 76px;
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-align: center;
+  margin: 0;
+  color: var(--hf-ink);
+}
+
+.scene-title--hook {
+  font-size: 98px;
+  line-height: 1.02;
+}
+
+.scene-kicker {
+  font-family: var(--hf-font-mono);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--hf-ink);
+  background: var(--hf-surface);
+  border: 3px solid var(--hf-ink);
+  border-radius: 14px;
+  padding: 10px 22px;
+  box-shadow: var(--hf-shadow-sm);
+}
+
+/* 2x3 Grid (Hook & Recap) */
+.rag-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+.rag-tile {
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: 18px;
+  box-shadow: var(--hf-shadow-sm);
+  padding: 26px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rag-tile__num {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--hf-ink);
+  color: var(--hf-ink-inverse);
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rag-tile.is-highlight .rag-tile__num {
+  background: var(--hf-accent);
+}
+
+.rag-tile__label {
+  font-size: 34px;
+  font-weight: 800;
+  color: var(--hf-ink);
+}
+
+/* Vertical Pipeline Diagram (scaled ~1.4x) */
+.pipe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+}
+
+.pipe-node {
+  width: 100%;
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: 18px;
+  box-shadow: var(--hf-shadow-sm);
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pipe-node--muted {
+  background: var(--hf-surface-muted);
+  color: var(--hf-ink-muted);
+  border-color: #78716c;
+  box-shadow: 3px 4px 0px #78716c;
+}
+
+.pipe-node--active {
+  background: var(--hf-accent);
+  color: var(--hf-ink-inverse);
+  border-color: var(--hf-ink);
+  box-shadow: var(--hf-shadow-md);
+}
+
+.pipe-node--active .pipe-node__meta {
+  color: #ffffff;
+}
+
+.pipe-node__title {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.pipe-node__meta {
+  font-family: var(--hf-font-mono);
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--hf-ink-muted);
+}
+
+.pipe-arrow {
+  position: relative;
+  width: 5px;
+  height: 40px;
+  background: var(--hf-ink);
+}
+
+.pipe-arrow::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: -7px;
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+  border-top: 12px solid var(--hf-ink);
+}
+
+.flow-dot {
+  position: absolute;
+  top: 0;
+  left: -8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--hf-accent);
+  border: 2.5px solid var(--hf-ink);
+}
+
+/* Dual-lane Hybrid split */
+.split-lanes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  width: 100%;
+}
+
+.lane-card {
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: 18px;
+  box-shadow: var(--hf-shadow-sm);
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lane-card--bad {
+  border-color: var(--hf-accent);
+}
+
+.lane-card--good {
+  border-color: var(--hf-green);
+  background: #f0fdf4;
+}
+
+.mono-chip {
+  display: inline-block;
+  font-family: var(--hf-font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 10px;
+  border: 2.5px solid var(--hf-ink);
+  background: var(--hf-surface);
+  align-self: flex-start;
+}
+
+.mono-chip--accent {
+  background: var(--hf-accent);
+  color: var(--hf-ink-inverse);
+}
+
+/* Doc stack */
+.doc-row {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.doc-card {
+  background: var(--hf-surface);
+  border: 3px solid var(--hf-ink);
+  border-radius: 16px;
+  box-shadow: 4px 5px 0px var(--hf-ink);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.doc-card--win {
+  background: #fef2f2;
+  border-color: var(--hf-accent);
+  box-shadow: 5px 6px 0px var(--hf-accent);
+}
+
+/* Graph Clusters */
+.graph-box {
+  width: 100%;
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: 20px;
+  box-shadow: var(--hf-shadow-md);
+  padding: 24px;
+}
+
+.cluster-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.cluster-card {
+  background: var(--hf-surface);
+  border: 3px solid var(--hf-ink);
+  border-radius: 16px;
+  box-shadow: 4px 5px 0px var(--hf-ink);
+  padding: 20px 14px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+/* Self-RAG Badges */
+.token-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  width: 100%;
+}
+
+.token-badge {
+  background: var(--hf-surface);
+  border: 3px solid var(--hf-ink);
+  border-radius: 16px;
+  box-shadow: 4px 5px 0px var(--hf-ink);
+  padding: 24px 20px;
+  font-family: var(--hf-font-mono);
+  font-size: 30px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Agentic Tools & Loop */
+.tool-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.tool-box {
+  background: var(--hf-surface);
+  border: 3px solid var(--hf-ink);
+  border-radius: 16px;
+  box-shadow: 4px 5px 0px var(--hf-ink);
+  padding: 22px 12px;
+  text-align: center;
+  font-family: var(--hf-font-mono);
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.cta-box {
+  width: 100%;
+  background: var(--hf-accent);
+  color: var(--hf-ink-inverse);
+  border: var(--hf-border);
+  border-radius: 20px;
+  box-shadow: var(--hf-shadow-md);
+  padding: 28px 32px;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+}

@@ -1,0 +1,327 @@
+/* ==========================================================================
+   TOURISTA — MALDIVES & SRI LANKA REEL STYLES (OPTION A: NEO-BRUTALIST PAPER)
+   ========================================================================== */
+
+:root {
+  --tr-maldives: #0ea5e9;
+  --tr-srilanka: #16a34a;
+  --tr-purple: #8a52ba;
+  --tr-navy: #1c0f36;
+  --tr-font-bn: "Noto Sans Bengali", "Inter", sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--hf-paper);
+  font-family: var(--tr-font-bn);
+}
+
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  font-family: var(--tr-font-bn);
+}
+
+/* Watermark pill (Scenes 1-5) */
+.tr-watermark {
+  position: absolute;
+  top: 138px;
+  left: 84px;
+  background: var(--tr-navy);
+  border: 2.5px solid var(--hf-ink);
+  border-radius: 14px;
+  box-shadow: 3px 4px 0px var(--hf-ink);
+  padding: 10px 18px;
+  display: inline-flex;
+  align-items: center;
+  z-index: 42;
+}
+
+.tr-watermark img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+/* Safe zone stage & captions */
+.hf-caption-wrap {
+  bottom: 435px;
+  left: 84px;
+  right: 165px;
+}
+
+.hf-caption-pill {
+  font-family: var(--tr-font-bn);
+  font-size: 34px;
+}
+
+.stage {
+  position: absolute;
+  top: 215px;
+  left: 84px;
+  right: 165px;
+  bottom: 535px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scene-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.scene-title {
+  font-family: var(--tr-font-bn);
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.18;
+  text-align: center;
+  margin: 0;
+  color: var(--hf-ink);
+}
+
+/* Split Screen Hook */
+.split-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.split-half {
+  width: 100%;
+  border: var(--hf-border);
+  border-radius: 20px;
+  box-shadow: var(--hf-shadow-md);
+  padding: 26px 28px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.split-half--maldives {
+  background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);
+}
+
+.split-half--srilanka {
+  background: linear-gradient(135deg, #15803d 0%, #16a34a 100%);
+}
+
+.split-half__title {
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.split-half__sub {
+  font-family: var(--hf-font-mono);
+  font-size: 20px;
+  opacity: 0.92;
+  margin-top: 4px;
+}
+
+/* Feature Cards (Maldives / Sri Lanka) */
+.feature-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.feature-card {
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: 18px;
+  box-shadow: var(--hf-shadow-sm);
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.feature-card__left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.feature-card__icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  border: 2.5px solid var(--hf-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  flex-shrink: 0;
+}
+
+.feature-card__title {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--hf-ink);
+}
+
+.feature-card__tag {
+  font-family: var(--hf-font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 2px solid var(--hf-ink);
+  background: var(--hf-surface-muted);
+}
+
+/* Checklist Card (Scene 4) */
+.checklist-card {
+  width: 100%;
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: 22px;
+  box-shadow: var(--hf-shadow-lg);
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--hf-ink);
+  padding-bottom: 12px;
+  border-bottom: 2px dashed #e5e7eb;
+}
+
+.check-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.check-tick {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--tr-srilanka);
+  color: #ffffff;
+  border: 2px solid var(--hf-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* Price Card (Scene 5) */
+.price-card {
+  position: relative;
+  width: 100%;
+  background: var(--hf-surface);
+  border: 4px solid var(--hf-ink);
+  border-radius: 26px;
+  box-shadow: 10px 12px 0px var(--tr-navy);
+  padding: 36px 32px;
+  text-align: center;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.price-card__shine {
+  position: absolute;
+  top: -40%;
+  left: -60%;
+  width: 45%;
+  height: 180%;
+  background: linear-gradient(90deg, transparent, rgba(138, 82, 186, 0.18), transparent);
+  transform: rotate(22deg);
+  pointer-events: none;
+}
+
+.price-card__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.price-card__brand img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.price-card__amount {
+  font-size: 92px;
+  font-weight: 800;
+  color: var(--tr-purple);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+/* End Card (Scene 6) */
+.endcard {
+  width: 100%;
+  background-color: var(--tr-navy);
+  border: 4px solid var(--hf-ink);
+  border-radius: 26px;
+  box-shadow: 10px 12px 0px var(--hf-ink);
+  padding: 38px 30px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.endcard__logo {
+  width: 460px;
+  max-width: 85%;
+  height: auto;
+}
+
+.phone-pill {
+  width: 100%;
+  background: #ffffff;
+  color: var(--tr-navy);
+  border: 3px solid var(--hf-ink);
+  border-radius: 16px;
+  box-shadow: 4px 5px 0px var(--tr-purple);
+  padding: 16px 22px;
+  font-family: var(--hf-font-mono);
+  font-size: 32px;
+  font-weight: 800;
+}

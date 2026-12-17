@@ -1,0 +1,248 @@
+/* ==========================================================================
+   5 AI JOBS FOR 2027 — DARK ISOMETRIC TECH (FB REEL 9:16)
+   ========================================================================== */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+}
+
+.dt-stepper {
+  top: 68px;
+  left: 56px;
+  right: 56px;
+}
+
+.aj-stage {
+  position: absolute;
+  top: 205px;
+  left: 64px;
+  right: 120px;
+  bottom: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.aj-scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 18px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.aj-series-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  border-radius: 9999px;
+  background: rgba(163, 230, 53, 0.14);
+  border: 1.5px solid var(--hf-lime);
+  color: var(--hf-lime);
+  font-family: var(--hf-font-mono);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.aj-role-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.aj-role-num {
+  background: var(--hf-lime);
+  color: var(--hf-ink-dark);
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  font-weight: 800;
+  padding: 6px 16px;
+  border-radius: 9999px;
+}
+
+.aj-role-title {
+  font-size: 46px;
+  font-weight: 800;
+  color: var(--hf-ink);
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.aj-stack-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.aj-fear-card {
+  background: rgba(244, 63, 94, 0.1);
+  border: 1.5px solid rgba(244, 63, 94, 0.5);
+  border-radius: 14px;
+  padding: 18px 24px;
+  font-family: var(--hf-font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  color: #fda4af;
+}
+
+.aj-slam-stat {
+  background: var(--hf-lime);
+  color: var(--hf-ink-dark);
+  border-radius: 18px;
+  padding: 24px 32px;
+  text-align: center;
+  width: 100%;
+  box-shadow: 0 0 40px rgba(163, 230, 53, 0.28);
+}
+
+.aj-slam-stat__num {
+  font-size: 88px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.aj-slam-stat__sub {
+  font-family: var(--hf-font-mono);
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* Mockups & Diagrams */
+.aj-phone {
+  width: 100%;
+  background: var(--hf-surface-solid);
+  border: 1.5px solid rgba(56, 189, 248, 0.4);
+  border-radius: 20px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.aj-phone__top {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--hf-font-mono);
+  font-size: 20px;
+  color: var(--hf-cyan);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding-bottom: 10px;
+}
+
+.aj-chat-user {
+  align-self: flex-end;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-size: 26px;
+}
+
+.aj-chat-ai {
+  align-self: flex-start;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-size: 26px;
+  color: #e0f2fe;
+}
+
+.aj-data-card {
+  width: 100%;
+  background: var(--hf-surface-solid);
+  border: 1.5px solid var(--hf-cyan);
+  border-radius: 16px;
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.aj-data-card__big {
+  font-size: 44px;
+  font-weight: 900;
+  color: var(--hf-lime);
+}
+
+.aj-data-card__src {
+  font-family: var(--hf-font-mono);
+  font-size: 20px;
+  color: var(--hf-ink-muted);
+}
+
+.aj-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.aj-exam {
+  width: 100%;
+  background: var(--hf-surface-solid);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.aj-exam-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.aj-vote-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.aj-vote-row {
+  background: var(--hf-surface-solid);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.dt-caption-wrap {
+  bottom: 340px;
+  left: 64px;
+  right: 120px;
+}
+
+.dt-brand-pill {
+  bottom: 265px;
+  left: calc(50% - 28px);
+}

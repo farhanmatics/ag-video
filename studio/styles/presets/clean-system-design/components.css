@@ -1,0 +1,315 @@
+/* ==========================================================================
+   CLEAN SYSTEM DESIGN — REUSABLE UI COMPONENTS
+   Requires ./tokens.css
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: var(--csd-width);
+  height: var(--csd-height);
+  overflow: hidden;
+  background: var(--csd-bg);
+  color: var(--csd-ink);
+  font-family: var(--csd-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Canvas & Stage */
+.csd-canvas {
+  position: relative;
+  width: var(--csd-width);
+  height: var(--csd-height);
+  background: var(--csd-bg-vignette);
+  overflow: hidden;
+}
+
+.csd-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: var(--csd-safe-top) var(--csd-safe-x) var(--csd-safe-bottom);
+}
+
+.csd-scene {
+  position: absolute;
+  inset: var(--csd-safe-top) var(--csd-safe-x) var(--csd-safe-bottom);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  opacity: 0;
+}
+
+/* Eyebrow Pills */
+.csd-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: var(--csd-radius-pill);
+  font-family: var(--csd-font-mono);
+  font-size: var(--csd-text-eyebrow);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--csd-surface-dark);
+  color: var(--csd-ink-inverse);
+  box-shadow: var(--csd-shadow-sm);
+}
+
+.csd-eyebrow--blue { background: var(--csd-blue); }
+.csd-eyebrow--red { background: var(--csd-red); }
+.csd-eyebrow--green { background: var(--csd-green); }
+
+/* Headlines & Signature Marker Highlight */
+.csd-title {
+  font-size: var(--csd-text-title);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  text-align: center;
+  color: var(--csd-ink);
+}
+
+.csd-title--hero {
+  font-size: var(--csd-text-hero);
+}
+
+.csd-subtitle {
+  font-size: var(--csd-text-lead);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: var(--csd-ink-secondary);
+}
+
+.csd-mark {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.csd-mark::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: 4px;
+  height: 0.34em;
+  border-radius: 6px;
+  background: var(--csd-blue-soft);
+  z-index: -1;
+}
+
+.csd-mark--red::after { background: var(--csd-red-soft); }
+.csd-mark--green::after { background: var(--csd-green-soft); }
+.csd-mark--blue { color: var(--csd-blue); }
+.csd-mark--red { color: var(--csd-red); }
+
+/* Clean Elevated Cards */
+.csd-card {
+  width: 100%;
+  background: var(--csd-surface);
+  border: 1.5px solid var(--csd-border-color);
+  border-radius: var(--csd-radius-lg);
+  box-shadow: var(--csd-shadow-md);
+  padding: 26px 30px;
+}
+
+.csd-card__head {
+  font-family: var(--csd-font-mono);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--csd-ink-muted);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Query / Code Footer Bar inside Cards */
+.csd-code-bar {
+  width: 100%;
+  background: var(--csd-surface-dark);
+  color: var(--csd-ink-inverse);
+  border-radius: var(--csd-radius-md);
+  padding: 16px 22px;
+  font-family: var(--csd-font-mono);
+  font-size: 22px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.csd-badge-ok {
+  color: #4ade80;
+  font-weight: 700;
+}
+
+.csd-badge-err {
+  color: #f87171;
+  font-weight: 700;
+}
+
+/* Diagram / Tree Nodes */
+.csd-node {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: var(--csd-radius-sm);
+  background: var(--csd-surface);
+  border: 1.5px solid var(--csd-border-strong);
+  font-family: var(--csd-font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--csd-ink);
+  box-shadow: var(--csd-shadow-sm);
+}
+
+.csd-node--active {
+  background: var(--csd-blue);
+  border-color: var(--csd-blue);
+  color: var(--csd-ink-inverse);
+}
+
+.csd-node--danger {
+  background: var(--csd-red-soft);
+  border-color: var(--csd-red);
+  color: var(--csd-red);
+}
+
+/* Comparison Grid (Demo vs Production / Relational vs Vector) */
+.csd-compare-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.csd-compare-card {
+  background: var(--csd-surface);
+  border: 1.5px solid var(--csd-border-color);
+  border-radius: var(--csd-radius-md);
+  box-shadow: var(--csd-shadow-sm);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.csd-compare-card--danger {
+  border-color: rgba(220, 38, 38, 0.35);
+  background: #fffafa;
+}
+
+/* Dark B-Roll Cutout Backdrop (Scene Overlay Mode) */
+.csd-broll-scene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  overflow: hidden;
+  background: #0b1120;
+}
+
+.csd-broll-scene video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.42) saturate(0.9);
+}
+
+.csd-broll-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  padding: var(--csd-safe-top) var(--csd-safe-x) var(--csd-safe-bottom);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.csd-float-pill {
+  background: var(--csd-surface);
+  color: var(--csd-ink);
+  border-radius: var(--csd-radius-md);
+  box-shadow: var(--csd-shadow-lg);
+  padding: 16px 28px;
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* Progress / Trade-off Meter */
+.csd-meter-track {
+  width: 100%;
+  height: 22px;
+  border-radius: var(--csd-radius-pill);
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.csd-meter-fill {
+  height: 100%;
+  width: 100%;
+  border-radius: var(--csd-radius-pill);
+  background: var(--csd-blue);
+  transform-origin: left center;
+}
+
+/* Social Save Card & Poll Outro */
+.csd-social-card {
+  width: 100%;
+  background: var(--csd-surface);
+  border: 1.5px solid var(--csd-border-color);
+  border-radius: var(--csd-radius-lg);
+  box-shadow: var(--csd-shadow-md);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.csd-poll-row {
+  width: 100%;
+  background: var(--csd-surface-muted);
+  border: 1.5px solid var(--csd-border-color);
+  border-radius: var(--csd-radius-md);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Bottom Watermark Handle */
+.csd-handle {
+  position: absolute;
+  left: 50%;
+  bottom: 72px;
+  transform: translateX(-50%);
+  font-family: var(--csd-font-mono);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--csd-ink-muted);
+  letter-spacing: 0.02em;
+  z-index: 20;
+}

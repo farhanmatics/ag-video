@@ -1,0 +1,216 @@
+/* ==========================================================================
+   DARK ISOMETRIC TECH — REUSABLE COMPONENTS
+   Requires tokens.css
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 1. Dark Obsidian Canvas with Subtle Isometric/Diagonal Grid */
+.dt-canvas {
+  position: relative;
+  width: var(--hf-width);
+  height: var(--hf-height);
+  overflow: hidden;
+  font-family: var(--hf-font-sans);
+  color: var(--hf-ink);
+  background-color: var(--hf-ground);
+  background-image:
+    radial-gradient(circle at 50% 45%, rgba(56, 189, 248, 0.06) 0%, transparent 65%),
+    linear-gradient(30deg, var(--hf-grid-line) 1px, transparent 1px),
+    linear-gradient(150deg, var(--hf-grid-line) 1px, transparent 1px);
+  background-size: 100% 100%, 72px 42px, 72px 42px;
+}
+
+/* 2. Top Segmented Stepper HUD */
+.dt-stepper {
+  position: absolute;
+  top: var(--hf-safe-top);
+  left: var(--hf-safe-x);
+  right: var(--hf-safe-x);
+  background: var(--hf-surface);
+  border: var(--hf-border-hairline);
+  border-radius: var(--hf-radius-md);
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 40;
+}
+
+.dt-stepper__label {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--hf-ink);
+  line-height: 1.2;
+  min-width: 110px;
+}
+
+.dt-stepper__tracks {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  flex: 1;
+}
+
+.dt-step {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dt-step__bar {
+  height: 5px;
+  border-radius: var(--hf-radius-pill);
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.dt-step__fill {
+  height: 100%;
+  width: 0%;
+  background: var(--hf-lime);
+}
+
+.dt-step.is-done .dt-step__fill {
+  width: 100%;
+}
+
+.dt-step__name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--hf-ink-muted);
+  text-align: center;
+}
+
+.dt-step.is-active .dt-step__name {
+  color: var(--hf-lime);
+}
+
+/* 3. Headlines & Signature Neon-Lime Marker Highlight */
+.dt-headline {
+  font-size: var(--hf-text-title);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--hf-ink);
+  margin: 0;
+}
+
+.dt-marker {
+  display: inline-block;
+  background: var(--hf-lime);
+  color: var(--hf-ink-dark);
+  padding: 2px 14px;
+  border-radius: 4px;
+  font-weight: 800;
+}
+
+.dt-accent-text {
+  color: var(--hf-lime);
+}
+
+/* 4. Dark Glass Cards & Outlined Badges */
+.dt-card {
+  background: var(--hf-surface);
+  border: var(--hf-border-hairline);
+  border-radius: var(--hf-radius-md);
+  padding: 24px 28px;
+  backdrop-filter: blur(8px);
+}
+
+.dt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: var(--hf-radius-sm);
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  background: rgba(10, 13, 18, 0.8);
+  color: var(--hf-ink);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.dt-checklist {
+  background: var(--hf-surface-solid);
+  border: var(--hf-border-hairline);
+  border-radius: var(--hf-radius-md);
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dt-check-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.dt-check-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--hf-lime);
+  color: var(--hf-ink-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+/* 5. Bare Floating Captions (Active / Dimmed-Blurred Upcoming) */
+.dt-caption-wrap {
+  position: absolute;
+  left: var(--hf-safe-x);
+  right: var(--hf-safe-x);
+  bottom: 340px;
+  text-align: center;
+  z-index: 45;
+}
+
+.dt-caption {
+  font-size: var(--hf-text-caption);
+  font-weight: 800;
+  line-height: 1.25;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.85);
+}
+
+.dt-caption .is-spoken {
+  color: var(--hf-ink);
+}
+
+.dt-caption .is-active {
+  color: var(--hf-ink);
+  border: 2px solid var(--hf-lime);
+  background: var(--hf-lime-soft);
+  padding: 2px 10px;
+  border-radius: 6px;
+}
+
+.dt-caption .is-upcoming {
+  color: var(--hf-ink-dim);
+  filter: blur(1.5px);
+}
+
+/* 6. Bottom Brand Pill */
+.dt-brand-pill {
+  position: absolute;
+  bottom: 180px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  color: var(--hf-ink-dark);
+  font-size: 24px;
+  font-weight: 800;
+  padding: 8px 26px;
+  border-radius: var(--hf-radius-pill);
+  z-index: 40;
+}

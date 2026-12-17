@@ -1,0 +1,35 @@
+{
+  "measuredFrom": "style referene/new-sample-2/dark.mp4",
+  "loudness": {
+    "targetLufs": -12.1,
+    "shortTermMaxLufs": -10.1,
+    "samplePeakDb": -0.3,
+    "truePeakLimitDb": -0.5,
+    "silenceGaps": 0
+  },
+  "voiceover": {
+    "cadence": "Steady, authoritative tech-explainer narration with zero dead air; pairs well with 0.63s median visual holds."
+  },
+  "sfxCues": {
+    "hard_cut": {
+      "trigger": "hardCut()",
+      "sound": "Tight low-end sub-thump / digital snap",
+      "gainDb": -10
+    },
+    "marker_highlight": {
+      "trigger": "markerHighlight()",
+      "sound": "Crisp synth swipe / highlighter zip",
+      "gainDb": -14
+    },
+    "wireframe_draw": {
+      "trigger": "wireframeDraw()",
+      "sound": "Subtle rising data-pulse / HUD hum",
+      "gainDb": -16
+    },
+    "isometric_pop": {
+      "trigger": "isometricPop()",
+      "sound": "Clean muted UI pop",
+      "gainDb": -14
+    }
+  }
+}

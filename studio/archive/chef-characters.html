@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Chef LLM — Character Sheet</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/dark-isometric-tech/components.css" />
+    <style>
+      html, body, #root {
+        margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden;
+      }
+      .sheet {
+        position: absolute; inset: 70px 60px;
+        display: flex; flex-direction: column; align-items: center; gap: 24px;
+      }
+      .char-grid {
+        display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; width: 100%;
+      }
+      .char-card {
+        background: var(--hf-surface); border: var(--hf-border-hairline);
+        border-radius: 18px; padding: 20px;
+        display: flex; flex-direction: column; align-items: center; gap: 10px;
+      }
+      .char-label {
+        font-family: var(--hf-font-mono); font-size: 24px; font-weight: 700; color: var(--hf-lime);
+      }
+      .mini-row {
+        display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="dt-canvas" data-composition-id="main" data-start="0" data-duration="0.1" data-width="1080" data-height="1920" data-fps="30">
+      <div class="sheet">
+        <div class="dt-chip" style="border-color: var(--hf-lime); color: var(--hf-lime);">CHEF LLM · CHARACTER SHEET</div>
+        <h1 class="dt-headline" style="font-size: 68px; text-align: center;">
+          Meet the <span class="dt-marker">Kitchen</span>
+        </h1>
+        <div id="grid" class="char-grid"></div>
+      </div>
+    </div>
+    <script type="module">
+      import { headChefSvg, loneChefSvg, miniCookSvg, fridgeSvg } from "./chef-characters.js";
+      const grid = document.getElementById("grid");
+      const items = [
+        { label: "HEAD CHEF · NORMAL", svg: headChefSvg("normal", 200) },
+        { label: "HEAD CHEF · STRESSED", svg: headChefSvg("stressed", 200) },
+        { label: "HEAD CHEF · SMUG", svg: headChefSvg("smug", 200) },
+        { label: "HEAD CHEF · PROUD", svg: headChefSvg("proud", 200) },
+        { label: "LONE CHEF · CPU", svg: loneChefSvg(190) },
+        { label: "MINI COOKS · GPU (×12)", svg: `<div class="mini-row">${Array(12).fill(miniCookSvg(48)).join("")}</div>` },
+        { label: "FRIDGE · CALM", svg: fridgeSvg("calm", 180) },
+        { label: "FRIDGE · PANICKING", svg: fridgeSvg("panicking", 180) },
+      ];
+      grid.innerHTML = items.map(i => `<div class="char-card">${i.svg}<div class="char-label">${i.label}</div></div>`).join("");
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

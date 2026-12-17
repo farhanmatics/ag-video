@@ -1,0 +1,255 @@
+/* ==========================================================================
+   STOP YES-MAN AI — FACELESS NEO-BRUTALIST PAPER REEL (9:16)
+   ========================================================================== */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--hf-paper);
+}
+
+.ym-stage {
+  position: absolute;
+  top: 190px;
+  left: 64px;
+  right: 120px;
+  bottom: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ym-scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 20px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ym-title {
+  font-family: var(--hf-font-sans);
+  font-size: 76px;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-align: center;
+  margin: 0;
+  color: var(--hf-ink);
+}
+
+.ym-bubble-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  width: 100%;
+}
+
+.ym-bubble-chip {
+  background: #f7f6f3;
+  color: #131313;
+  border: 3px solid #131313;
+  border-radius: 20px;
+  box-shadow: 4px 5px 0px #131313;
+  padding: 14px 24px;
+  font-size: 32px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ym-news {
+  width: 100%;
+  background: #f7f6f3;
+  border: 3px solid #131313;
+  border-radius: 18px;
+  box-shadow: 6px 8px 0px #131313;
+  padding: 28px 32px;
+}
+
+.ym-news__meta {
+  font-family: var(--hf-font-mono);
+  font-size: 24px;
+  font-weight: 700;
+  color: #df2c1d;
+  margin-bottom: 10px;
+}
+
+.ym-news__title {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.18;
+  color: #131313;
+}
+
+.ym-card {
+  width: 100%;
+  background: #f7f6f3;
+  color: #131313;
+  border: 3px solid #131313;
+  border-radius: 18px;
+  box-shadow: 6px 8px 0px #131313;
+  padding: 32px 34px;
+}
+
+.ym-card--amber {
+  border-color: #f2b544;
+  box-shadow: 6px 8px 0px #f2b544;
+}
+
+.ym-card__top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.ym-pill {
+  background: #df2c1d;
+  color: #ffffff;
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  font-weight: 800;
+  padding: 8px 18px;
+  border-radius: 9999px;
+}
+
+.ym-pill--amber {
+  background: #f2b544;
+  color: #131313;
+}
+
+.ym-tech-name {
+  font-family: var(--hf-font-serif);
+  font-style: italic;
+  font-size: 52px;
+  color: #df2c1d;
+  line-height: 1;
+}
+
+.ym-prompt-mono {
+  font-family: var(--hf-font-mono);
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.32;
+  color: #131313;
+}
+
+/* Settings UI Mockup */
+.ym-win {
+  width: 100%;
+  background: #ffffff;
+  border: 3px solid #131313;
+  border-radius: 20px;
+  box-shadow: 8px 10px 0px #131313;
+  overflow: hidden;
+}
+
+.ym-win__bar {
+  background: #131313;
+  color: #ffffff;
+  padding: 18px 26px;
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ym-win__body {
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ym-win__nav {
+  padding: 16px 22px;
+  border: 2.5px solid #131313;
+  border-radius: 12px;
+  background: #fef2f2;
+  font-size: 28px;
+  font-weight: 800;
+  color: #df2c1d;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ym-win__box {
+  border: 2.5px solid #131313;
+  border-radius: 14px;
+  padding: 20px;
+  background: #f7f6f3;
+  font-family: var(--hf-font-mono);
+  font-size: 26px;
+  line-height: 1.35;
+  color: #131313;
+}
+
+.ym-win__save {
+  align-self: flex-end;
+  background: #df2c1d;
+  color: #ffffff;
+  border: 2.5px solid #131313;
+  border-radius: 12px;
+  padding: 12px 28px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* Recap Grid */
+.ym-recap-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.ym-recap-row {
+  background: #f7f6f3;
+  border: 3px solid #131313;
+  border-radius: 14px;
+  box-shadow: 4px 5px 0px #131313;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.hf-caption-wrap {
+  bottom: 350px;
+  left: 64px;
+  right: 120px;
+}
+
+.hf-caption-pill {
+  font-size: 50px;
+  padding: 16px 32px;
+}
+
+.ym-handle {
+  position: absolute;
+  bottom: 285px;
+  left: 64px;
+  right: 120px;
+  text-align: center;
+  font-family: var(--hf-font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--hf-ink-muted);
+  z-index: 40;
+}

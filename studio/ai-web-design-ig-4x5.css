@@ -1,0 +1,152 @@
+/* ==========================================================================
+   AI WEBSITE DESIGN TOOLS — INSTAGRAM 4:5 (1080x1350) WITH 1:1 SAFE ZONE
+   All HUD, visuals, captions, and handle sit inside y: 135..1215
+   ========================================================================== */
+
+html,
+body,
+#root {
+  width: 1080px;
+  height: 1350px;
+}
+
+.hf-top-progress {
+  top: 135px;
+}
+
+.hf-hud {
+  top: 154px;
+  left: 56px;
+  right: 56px;
+}
+
+.aw-stage {
+  top: 205px;
+  left: 56px;
+  right: 56px;
+  bottom: 325px;
+}
+
+.aw-scene {
+  gap: 10px;
+}
+
+.aw-title {
+  font-size: 52px;
+}
+
+.aw-pill {
+  font-size: 20px;
+  padding: 6px 14px;
+}
+
+.aw-tool-name {
+  font-size: 42px;
+}
+
+.aw-clone-row {
+  gap: 12px;
+}
+
+.aw-clone-card {
+  padding: 12px 12px;
+  gap: 6px;
+}
+
+.aw-clone-h {
+  font-size: 22px;
+}
+
+.aw-clone-bar {
+  height: 26px;
+}
+
+.aw-chip {
+  padding: 7px 14px;
+  font-size: 20px;
+}
+
+.aw-media-frame {
+  max-height: 410px !important;
+}
+
+.aw-split {
+  gap: 12px;
+}
+
+.aw-term {
+  padding: 12px 14px;
+  font-size: 18px;
+  gap: 6px;
+}
+
+.aw-term__ok {
+  font-size: 16px;
+}
+
+.aw-phone {
+  padding: 10px;
+  gap: 6px;
+}
+
+.aw-phone__bar {
+  font-size: 15px;
+}
+
+.aw-phone__block {
+  height: 20px;
+}
+
+.aw-drop-card {
+  padding: 14px 18px;
+}
+
+.aw-drop-file {
+  font-size: 20px;
+  padding: 8px 14px;
+}
+
+.aw-drop-prompt {
+  font-size: 20px;
+}
+
+.aw-ba-grid {
+  gap: 14px;
+}
+
+.aw-ba-col {
+  padding: 14px;
+  gap: 8px;
+}
+
+.aw-ba-preview {
+  min-height: 160px;
+  padding: 14px;
+}
+
+.aw-recap-grid {
+  gap: 10px;
+}
+
+.aw-recap-row {
+  padding: 11px 18px;
+  font-size: 24px;
+}
+
+.hf-caption-wrap {
+  bottom: 210px;
+  left: 56px;
+  right: 56px;
+}
+
+.hf-caption-pill {
+  font-size: 36px;
+  padding: 10px 22px;
+}
+
+.aw-handle {
+  bottom: 160px;
+  left: 56px;
+  right: 56px;
+  font-size: 22px;
+}

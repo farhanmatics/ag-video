@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Stop Yes-Man AI — Cover Thumbnail</title>
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/components.css" />
+    <style>
+      html,
+      body,
+      #root {
+        margin: 0;
+        padding: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--hf-paper);
+      }
+
+      /* Centered inside 1080x1080 (y: 420..1500) so 9:16, 4:5, and 1:1 crops all frame cleanly */
+      .thumb-safe {
+        position: absolute;
+        top: 420px;
+        left: 0;
+        width: 1080px;
+        height: 1080px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 76px 72px 68px;
+        box-sizing: border-box;
+      }
+
+      .thumb-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: #131313;
+        color: #f7f6f3;
+        font-family: var(--hf-font-mono);
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 10px 24px;
+        border-radius: 9999px;
+      }
+
+      .thumb-kicker__dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 9999px;
+        background: #df2c1d;
+      }
+
+      .thumb-title {
+        font-family: var(--hf-font-sans);
+        font-size: 92px;
+        font-weight: 800;
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+        text-align: center;
+        margin: 0;
+        color: var(--hf-ink);
+      }
+
+      .thumb-card {
+        width: 100%;
+        background: #f7f6f3;
+        border: 3.5px solid #131313;
+        border-radius: 22px;
+        box-shadow: 8px 10px 0px #131313;
+        padding: 30px 32px;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .thumb-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #ffffff;
+        color: #131313;
+        border: 2.5px solid #131313;
+        border-radius: 9999px;
+        box-shadow: 3px 4px 0px #131313;
+        padding: 12px 22px;
+        font-family: var(--hf-font-sans);
+        font-size: 28px;
+        font-weight: 800;
+      }
+
+      .thumb-pill__num {
+        background: #df2c1d;
+        color: #ffffff;
+        font-family: var(--hf-font-mono);
+        font-size: 22px;
+        font-weight: 800;
+        padding: 4px 12px;
+        border-radius: 9999px;
+      }
+
+      .thumb-handle {
+        font-family: var(--hf-font-mono);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--hf-ink-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      class="hf-paper-bg"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="1"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <div class="thumb-safe">
+        <div class="thumb-kicker">
+          <span class="thumb-kicker__dot"></span>
+          <span>AI WORKFLOW · SAVE THIS</span>
+        </div>
+
+        <h1 class="thumb-title">
+          5 Prompts to Stop <span class="hf-emphasis">Yes-Man AI</span>
+        </h1>
+
+        <div class="thumb-card">
+          <div class="thumb-pill"><span class="thumb-pill__num">01</span>Devil's Advocate</div>
+          <div class="thumb-pill"><span class="thumb-pill__num">02</span>Pre-mortem</div>
+          <div class="thumb-pill"><span class="thumb-pill__num">03</span>Red Team</div>
+          <div class="thumb-pill"><span class="thumb-pill__num">04</span>Expose</div>
+          <div class="thumb-pill"><span class="thumb-pill__num">05</span>Brutal Honesty</div>
+        </div>
+
+        <div class="thumb-handle">@learn.with.han</div>
+      </div>
+    </div>
+  </body>
+</html>

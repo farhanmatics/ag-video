@@ -1,0 +1,263 @@
+/* ==========================================================================
+   AG-VIDEO REUSABLE COMPONENTS
+   Requires tokens.css
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 1. Paper Canvas with Dot-Matrix Grid & Vignette */
+.hf-paper-bg {
+  position: relative;
+  width: var(--hf-width);
+  height: var(--hf-height);
+  overflow: hidden;
+  font-family: var(--hf-font-sans);
+  color: var(--hf-ink);
+  background-color: var(--hf-paper);
+  background-image:
+    radial-gradient(circle at center, transparent 55%, rgba(20, 20, 20, 0.08) 100%),
+    radial-gradient(var(--hf-dot-color) 2px, transparent 2px);
+  background-size: 100% 100%, 32px 32px;
+}
+
+/* 2. Top Progress Bar */
+.hf-top-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: transparent;
+  z-index: 50;
+}
+
+.hf-top-progress__fill {
+  height: 100%;
+  width: 0%;
+  background: var(--hf-accent);
+}
+
+/* 3. Top HUD Header (Breadcrumb + Step Dots) */
+.hf-hud {
+  position: absolute;
+  top: var(--hf-safe-top);
+  left: var(--hf-safe-x);
+  right: var(--hf-safe-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 40;
+}
+
+.hf-hud__breadcrumb {
+  font-family: var(--hf-font-mono);
+  font-size: var(--hf-text-hud);
+  color: var(--hf-ink-muted);
+  letter-spacing: 0.06em;
+}
+
+.hf-step-dots {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hf-step-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--hf-radius-pill);
+  border: 2px solid var(--hf-ink-muted);
+  background: transparent;
+}
+
+.hf-step-dot.is-active {
+  width: 34px;
+  background: var(--hf-accent);
+  border-color: var(--hf-ink);
+}
+
+/* 4. Typography Helpers */
+.hf-headline {
+  font-family: var(--hf-font-sans);
+  font-size: var(--hf-text-title);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--hf-ink);
+  text-align: center;
+  margin: 0;
+}
+
+.hf-emphasis {
+  font-family: var(--hf-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--hf-accent);
+  font-size: 1.08em;
+}
+
+.hf-subcopy {
+  font-family: var(--hf-font-sans);
+  font-size: var(--hf-text-body);
+  font-weight: 500;
+  color: var(--hf-ink-muted);
+  text-align: center;
+}
+
+/* 5. Step Badge + Label */
+.hf-step-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hf-step-tag__pill {
+  background: var(--hf-accent);
+  color: var(--hf-ink-inverse);
+  font-family: var(--hf-font-sans);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 8px 20px;
+  border-radius: var(--hf-radius-pill);
+}
+
+.hf-step-tag__label {
+  font-family: var(--hf-font-mono);
+  font-size: 22px;
+  color: var(--hf-ink-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* 6. Neo-Brutalist Card & Window */
+.hf-card {
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: var(--hf-radius-md);
+  box-shadow: var(--hf-shadow-md);
+  padding: 28px 32px;
+}
+
+.hf-window {
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: var(--hf-radius-md);
+  box-shadow: var(--hf-shadow-md);
+  overflow: hidden;
+}
+
+.hf-window__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 2px solid #e7e5e4;
+}
+
+.hf-window__dots {
+  display: flex;
+  gap: 10px;
+}
+
+.hf-window__dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1.5px solid var(--hf-ink);
+}
+.hf-window__dot--red { background: #ef4444; }
+.hf-window__dot--amber { background: #f59e0b; }
+.hf-window__dot--green { background: #22c55e; }
+
+.hf-terminal {
+  background: var(--hf-terminal-bg);
+  color: #f5f5f4;
+  border: var(--hf-border);
+  border-radius: var(--hf-radius-md);
+  box-shadow: var(--hf-shadow-md);
+  font-family: var(--hf-font-mono);
+  overflow: hidden;
+}
+
+/* 7. Rotated Callout Stamp */
+.hf-stamp {
+  display: inline-block;
+  background: var(--hf-surface);
+  color: var(--hf-accent);
+  border: 3px solid var(--hf-accent);
+  border-radius: var(--hf-radius-sm);
+  padding: 10px 26px;
+  font-family: var(--hf-font-sans);
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transform: rotate(-4deg);
+  box-shadow: 0 4px 12px rgba(225, 48, 34, 0.14);
+}
+
+/* 8. Status & Action Pills */
+.hf-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: var(--hf-radius-pill);
+  border: 2px solid var(--hf-ink);
+  font-family: var(--hf-font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hf-pill--red { background: var(--hf-accent); color: var(--hf-ink-inverse); }
+.hf-pill--blue { background: var(--hf-blue); color: var(--hf-ink-inverse); }
+.hf-pill--green { background: var(--hf-green); color: var(--hf-ink-inverse); }
+.hf-pill--dark { background: var(--hf-ink); color: var(--hf-ink-inverse); }
+.hf-pill--light { background: var(--hf-surface); color: var(--hf-ink); }
+
+/* 9. Bottom Floating Caption Pill */
+.hf-caption-wrap {
+  position: absolute;
+  left: var(--hf-safe-x);
+  right: var(--hf-safe-x);
+  bottom: var(--hf-safe-bottom);
+  display: flex;
+  justify-content: center;
+  z-index: 45;
+}
+
+.hf-caption-pill {
+  background: var(--hf-surface);
+  border: var(--hf-border);
+  border-radius: 18px;
+  box-shadow: var(--hf-shadow-sm);
+  padding: 16px 32px;
+  font-family: var(--hf-font-sans);
+  font-size: var(--hf-text-caption);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.hf-caption-pill .is-spoken { color: var(--hf-ink); }
+.hf-caption-pill .is-active {
+  display: inline-block;
+  color: var(--hf-ink-inverse);
+  background: var(--hf-accent);
+  font-weight: 900;
+  font-size: 1.16em;
+  line-height: 1.08;
+  padding: 2px 12px;
+  margin: -2px 2px;
+  border-radius: 10px;
+  box-shadow: 2px 3px 0px var(--hf-ink);
+  transform: translateY(-2px);
+}
+.hf-caption-pill .is-upcoming { color: var(--hf-ink-upcoming); }

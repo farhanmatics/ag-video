@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Tourista — Maldives &amp; Sri Lanka Reel</title>
+    <script src="./vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/tokens.css" />
+    <link rel="stylesheet" href="./styles/presets/neo-brutalist-paper/components.css" />
+    <link rel="stylesheet" href="./tourista.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      class="hf-paper-bg"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="32.89"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- Audio Tracks -->
+      <audio
+        id="voiceover"
+        src="./assets/audio/tourista-voiceover.mp3"
+        data-start="0"
+        data-duration="30.89"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="bgm"
+        src="./assets/audio/lofi-music-background-hits-352712.mp3"
+        data-start="0"
+        data-duration="32.89"
+        data-volume="0.14"
+      ></audio>
+
+      <!-- Top Progress Bar -->
+      <div class="hf-top-progress">
+        <div id="top-progress-fill" class="hf-top-progress__fill" style="background: var(--tr-purple);"></div>
+      </div>
+
+      <!-- Top HUD -->
+      <div class="hf-hud">
+        <div id="hud-breadcrumb" class="hf-hud__breadcrumb" data-layout-allow-safe-zone>// 01 · hook · দুই স্বর্গ</div>
+        <div class="hf-step-dots">
+          <span class="hf-step-dot is-active"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+          <span class="hf-step-dot"></span>
+        </div>
+      </div>
+
+      <!-- Tourista Watermark (Scenes 1-5) -->
+      <div id="tr-watermark" class="tr-watermark" data-layout-allow-safe-zone>
+        <img src="./assets/tourista-logo/tourista-logo-white.png" alt="Tourista" />
+      </div>
+
+      <!-- Main Safe-Zone Stage -->
+      <main class="stage">
+        <!-- SCENE 1: HOOK -->
+        <section id="scene-1" class="scene">
+          <div class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill" style="background: var(--tr-purple);">TOURISTA HOLIDAYS</span>
+              <span class="hf-step-tag__label">6 NIGHTS · 7 DAYS</span>
+            </div>
+            <h1 id="s1-title" class="scene-title">
+              এক সফরে দুই <span class="hf-emphasis">স্বর্গ</span> 🇲🇻🇱🇰
+            </h1>
+          </div>
+
+          <div class="split-wrap">
+            <div id="s1-maldives" class="split-half split-half--maldives">
+              <div>
+                <div class="split-half__title">🌊 মালদ্বীপ</div>
+                <div class="split-half__sub">TURQUOISE LAGOONS &amp; ISLANDS</div>
+              </div>
+              <span class="hf-pill hf-pill--light">PART 01</span>
+            </div>
+            <div id="s1-srilanka" class="split-half split-half--srilanka">
+              <div>
+                <div class="split-half__title">🍃 শ্রীলঙ্কা</div>
+                <div class="split-half__sub">TEA HILLS · SIGIRIYA · TRAIN</div>
+              </div>
+              <span class="hf-pill hf-pill--light">PART 02</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 2: MALDIVES -->
+        <section id="scene-2" class="scene">
+          <div id="s2-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill" style="background: var(--tr-maldives);">🌊 মালদ্বীপ</span>
+              <span class="hf-step-tag__label">ISLAND PARADISE</span>
+            </div>
+            <h2 class="scene-title">নীল সমুদ্র ও <span class="hf-emphasis" style="color: var(--tr-maldives);">সাদা বালু</span></h2>
+          </div>
+
+          <div id="s2-cards" class="feature-stack">
+            <div class="feature-card">
+              <div class="feature-card__left">
+                <div class="feature-card__icon" style="background: #e0f2fe;">🌊</div>
+                <div class="feature-card__title">মালদ্বীপের নীল সমুদ্র</div>
+              </div>
+              <span class="feature-card__tag">LAGOON</span>
+            </div>
+            <div class="feature-card">
+              <div class="feature-card__left">
+                <div class="feature-card__icon" style="background: #fef9c3;">🏖️</div>
+                <div class="feature-card__title">সাদা বালুর সৈকত</div>
+              </div>
+              <span class="feature-card__tag">BEACH</span>
+            </div>
+            <div class="feature-card">
+              <div class="feature-card__left">
+                <div class="feature-card__icon" style="background: #dcfce7;">🌴</div>
+                <div class="feature-card__title">মনোমুগ্ধকর দ্বীপ</div>
+              </div>
+              <span class="feature-card__tag">ISLANDS</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 3: SRI LANKA -->
+        <section id="scene-3" class="scene">
+          <div id="s3-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill" style="background: var(--tr-srilanka);">🍃 শ্রীলঙ্কা</span>
+              <span class="hf-step-tag__label">HILLS &amp; HERITAGE</span>
+            </div>
+            <h2 class="scene-title">পাহাড়, চা-বাগান ও <span class="hf-emphasis" style="color: var(--tr-srilanka);">ট্রেন যাত্রা</span></h2>
+          </div>
+
+          <div id="s3-cards" class="feature-stack">
+            <div class="feature-card">
+              <div class="feature-card__left">
+                <div class="feature-card__icon" style="background: #dcfce7;">🌿</div>
+                <div class="feature-card__title">সবুজ পাহাড় ও চা-বাগান</div>
+              </div>
+              <span class="feature-card__tag">TEA HILLS</span>
+            </div>
+            <div class="feature-card">
+              <div class="feature-card__left">
+                <div class="feature-card__icon" style="background: #ffedd5;">⛰️</div>
+                <div class="feature-card__title">বিখ্যাত সিগিরিয়া</div>
+              </div>
+              <span class="feature-card__tag">Sigiriya</span>
+            </div>
+            <div class="feature-card">
+              <div class="feature-card__left">
+                <div class="feature-card__icon" style="background: #e0e7ff;">🚂</div>
+                <div class="feature-card__title">স্বপ্নের মতো ট্রেন যাত্রা</div>
+              </div>
+              <span class="feature-card__tag">Scenic Train</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 4: WHAT'S INCLUDED -->
+        <section id="scene-4" class="scene">
+          <div id="s4-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill" style="background: var(--tr-purple);">ALL-IN-ONE</span>
+              <span class="hf-step-tag__label">সব প্যাকেজেই!</span>
+            </div>
+            <h2 class="scene-title">প্যাকেজে যা <span class="hf-emphasis">থাকছে</span></h2>
+          </div>
+
+          <div id="s4-card" class="checklist-card">
+            <div class="check-item"><span class="check-tick">✓</span><span>রিটার্ন এয়ার টিকিট</span></div>
+            <div class="check-item"><span class="check-tick">✓</span><span>হোটেল + দৈনিক ব্রেকফাস্ট</span></div>
+            <div class="check-item"><span class="check-tick">✓</span><span>এয়ারপোর্ট পিকআপ ও ড্রপ</span></div>
+            <div class="check-item"><span class="check-tick">✓</span><span>দর্শনীয় স্থান ভ্রমণ ও পরিবহন</span></div>
+            <div class="check-item"><span class="check-tick">✓</span><span>ট্যুর প্ল্যানিং ও সহায়তা</span></div>
+          </div>
+        </section>
+
+        <!-- SCENE 5: PRICE -->
+        <section id="scene-5" class="scene">
+          <div id="s5-head" class="scene-head">
+            <div class="hf-step-tag">
+              <span class="hf-step-tag__pill">৬ রাত | ৭ দিন</span>
+              <span class="hf-step-tag__label">SPECIAL PACKAGE</span>
+            </div>
+          </div>
+
+          <div id="s5-price-card" class="price-card">
+            <div id="s5-shine" class="price-card__shine" data-layout-allow-overflow></div>
+            <div class="price-card__brand">
+              <img src="./assets/tourista-logo/tourista-icon.png" alt="Tourista Icon" />
+              <span style="font-size: 32px; font-weight: 800; color: var(--tr-navy);">জনপ্রতি মাত্র</span>
+            </div>
+            <div class="price-card__amount">৳৯৪,৫০০</div>
+            <div class="hf-pill hf-pill--dark">৬ রাত ৭ দিন · মালদ্বীপ + শ্রীলঙ্কা</div>
+          </div>
+        </section>
+
+        <!-- SCENE 6: CALL TO ACTION -->
+        <section id="scene-6" class="scene">
+          <div id="s6-endcard" class="endcard">
+            <div id="s6-urgent" class="hf-stamp" style="font-size: 28px; padding: 8px 20px;">📌 সিট সীমিত — বুকিং চলছে!</div>
+            <img class="endcard__logo" src="./assets/tourista-logo/tourista-logo-white.png" alt="Tourista" />
+            <div style="font-size: 26px; font-weight: 600; color: #e9d5ff;">আজই কল করুন টুরিস্টায়</div>
+            <div id="s6-phones" style="width: 100%; display: flex; flex-direction: column; gap: 14px;">
+              <div class="phone-pill">📞 +8801711-111222</div>
+              <div class="phone-pill">📞 +8801711-665778</div>
+            </div>
+            <div style="font-family: var(--hf-font-mono); font-size: 20px; color: #cbd5e1;">Your Journey, Our Responsibility.</div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Bottom Word-by-Word Caption Pill -->
+      <div class="hf-caption-wrap">
+        <div id="caption-pill" class="hf-caption-pill"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./tourista.js"></script>
+  </body>
+</html>

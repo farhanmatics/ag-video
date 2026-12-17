@@ -1,0 +1,19 @@
+{
+  "name": "ag-video",
+  "version": "1.0.0",
+  "description": "Style-guided programmatic video engine using HyperFrames, FFmpeg, Whisper, and Edge-TTS",
+  "private": true,
+  "scripts": {
+    "dev": "hyperframes preview studio",
+    "check": "cd studio && ../node_modules/.bin/hyperframes check",
+    "lint": "cd studio && ../node_modules/.bin/hyperframes lint",
+    "render": "cd studio && ../node_modules/.bin/hyperframes render -o ../export/output.mp4",
+    "doctor": "hyperframes doctor",
+    "transcribe": ".venv/bin/python scripts/transcribe.py",
+    "tts": ".venv/bin/python scripts/tts.py",
+    "tts:eleven": ".venv/bin/python scripts/tts_elevenlabs.py"
+  },
+  "dependencies": {
+    "hyperframes": "^0.10.8"
+  }
+}

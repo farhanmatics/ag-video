@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:01,860
+six types of rag in one minute.
+
+2
+00:00:02,420 --> 00:00:04,000
+Semantic rag, the default,
+
+3
+00:00:04,580 --> 00:00:06,120
+turns your question into a vector
+
+4
+00:00:06,120 --> 00:00:08,320
+and finds text with similar meaning.
+
+5
+00:00:08,840 --> 00:00:12,840
+Hybrid rag adds keyword search like Bm 25 on top.
+
+6
+00:00:13,400 --> 00:00:15,160
+So when you search for x170,
+
+7
+00:00:15,620 --> 00:00:16,900
+it finds the exact code,
+
+8
+00:00:17,320 --> 00:00:18,960
+not just something that sounds similar.
+
+9
+00:00:19,540 --> 00:00:22,240
+Graph rag, build a knowledge graph of people,
+
+10
+00:00:22,700 --> 00:00:23,600
+places and ideas,
+
+11
+00:00:24,120 --> 00:00:25,780
+then summarizes clusters of them.
+
+12
+00:00:26,180 --> 00:00:28,400
+That's how it answers big picture questions like,
+
+13
+00:00:28,400 --> 00:00:31,260
+where the main themes across all these documents.
+
+14
+00:00:31,820 --> 00:00:32,540
+Corrective rag,
+
+15
+00:00:33,160 --> 00:00:34,600
+a small evaluator grades,
+
+16
+00:00:35,040 --> 00:00:35,800
+what was retrieved.
+
+17
+00:00:36,280 --> 00:00:38,640
+Good results get trimmed to the useful parts.
+
+18
+00:00:39,120 --> 00:00:40,560
+Bad results get thrown out
+
+19
+00:00:40,560 --> 00:00:42,240
+and it searches the web instead.
+
+20
+00:00:42,800 --> 00:00:46,840
+Self rag, the model itself is trained to decide when to retrieve,
+
+21
+00:00:47,440 --> 00:00:49,240
+whether each passage is relevant
+
+22
+00:00:49,240 --> 00:00:52,680
+and whether it's own answer is actually supported by the source.
+
+23
+00:00:53,360 --> 00:00:54,080
+Agentic rag,
+
+24
+00:00:54,740 --> 00:00:56,360
+an agent plans the search,
+
+25
+00:00:56,360 --> 00:00:59,320
+picks which tools or databases to query,
+
+26
+00:00:59,980 --> 00:01:01,160
+runs multiple searches,
+
+27
+00:01:01,740 --> 00:01:03,740
+and keeps going until it has enough to answer.
+
+28
+00:01:04,200 --> 00:01:05,580
+Which one are you using in production?
+
+29
+00:01:06,140 --> 00:01:06,660
+Comment below.
